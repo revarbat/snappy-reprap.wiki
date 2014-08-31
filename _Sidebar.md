@@ -1,0 +1,1 @@
+[![Snappy Rendering](https://github.com/revarbat/snappy-reprap/wiki/snappy_small.png)](https://github.com/revarbat/snappy-reprap/wiki/Rendering)
