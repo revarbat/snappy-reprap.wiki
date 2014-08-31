@@ -3,7 +3,7 @@ Welcome to the Snappy-Reprap wiki!
 
 A snap-together 3D printer (reprap) design that minimizes use of screws and non-printed parts.
 
-![Snappy Full Rendering](https://github.com/revarbat/snappy-reprap/wiki/snappy_small.png)
+[![Snappy Full Rendering](https://github.com/revarbat/snappy-reprap/wiki/snappy_small.png)](Rendering)
 
 
 Links of Interest
