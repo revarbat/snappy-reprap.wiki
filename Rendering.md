@@ -1,0 +1,1 @@
+![Full Sized Snappy Rendering](snappy_full.png)
