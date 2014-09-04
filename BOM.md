@@ -61,20 +61,21 @@ _(**TBW:** Add links to download these.)_
 
 | Qty | Part File
 |----:|------------------------------------
-|   1 | cap\_parts.stl
-|   1 | drive\_gear\_parts.stl
-|   1 | motor\_mount\_plate\_parts.stl
-|   2 | rail\_with\_motor\_mount\_part.stl
-|   1 | rails\_90deg\_joint\_part.stl
-|   2 | rails\_end\_part.stl
-|   7 | rails\_part.stl
-|   1 | roller\_parts.stl
-|   3 | sled\_end\_parts.stl
-|   2 | support\_leg\_part.stl
-|   2 | xy\_joiner\_parts.stl
-|   4 | xy\_sled\_part.stl
-|   1 | z\_platform\_joint\_part.stl
-|   1 | z\_sled\_part.stl
-
-
-
+|   1 | tolerances_test_part.stl
+|   1 | drive_gear_parts.stl
+|   1 | extruder_mount_part.stl
+|   1 | lifter_nut_cap_part.stl OR lifter_nut_part.stl
+|   1 | lifter_rod_coupler_part.stl
+|   1 | motor_mount_plate_parts.stl
+|   2 | rail_with_motor_mount_part.stl
+|   4 | rails_end_part.stl
+|   6 | rails_part.stl
+|   1 | roller_cap_parts.stl
+|   2 | roller_parts.stl
+|   3 | sled_end_parts.stl
+|   2 | support_leg_part.stl
+|   2 | xy_joiner_parts.stl
+|   4 | xy_sled_part.stl
+|   1 | yz_joiner_part.stl
+|   1 | z_platform_joint_part.stl
+|   1 | z_sled_part.stl
