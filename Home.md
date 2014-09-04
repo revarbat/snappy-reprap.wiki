@@ -21,7 +21,7 @@ The basic design is still being worked on, and is subject to major changes.
 
 Updates
 -------
-The eponymous snap joiners have gotten adjusted and tested under fire!  I joined three Z platforms together and put a heft weight on the end.  They take a fair bit of pressure to get to snap into place, but I didn't need a mallet or anything. Once connected, they were solidly together, and didn't even wiggle when I shook them vigorously.  Given that the rail parts used for the extruder cantilever have even larger/stronger joiners, and fewer joints are needed, I no worry about it holding up!
+The eponymous snap joiners have gotten adjusted and tested under fire!  I joined three Z platforms together and put a hefty weight on the end.  They take a fair bit of pressure to get to snap into place, but I didn't need a mallet or anything. Once connected, they were solidly together, and didn't even wiggle when I shook them vigorously.  Given that the rail parts used for the extruder cantilever have even larger/stronger joiners, and fewer joints are needed, I no worry about it holding up!
 
 ![Joiner Test Image](https://raw.githubusercontent.com/wiki/revarbat/snappy-reprap/joiner_test.jpg)
 
