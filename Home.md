@@ -23,6 +23,8 @@ Updates
 -------
 The eponymous snap joiners have gotten adjusted and tested under fire!  I took three Z platforms I printed for various lifter nut capture tests, and joined them together.  They take a fair bit of pressure to get to snap into place, but I didn't need a mallet or anything. Once connected, they were solidly together, and didn't even wiggle when I shook them.  I was able to take a heavy dual extruder I had sitting around, and it was able to hold that weight at the far end of the connected platforms while I held the other end.  Given that the rails parts used for the extruder cantilever have even larger/stronger joiners, and only two are needed, I no worry about it holding up!
 
+![Joiner Test](https://github.com/revarbat/snappy-reprap/wiki/joiner_test.png)
+
 ---
 
 The X/Y slider got it's first motorized test, and it's a success!
