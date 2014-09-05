@@ -38,7 +38,7 @@ You'll need the following Hardware to build the cartesian frame:
 
 | Qty | Description                                   | Total Cost
 |----:|-----------------------------------------------|-----------:
-|   1 | 3/8" x 12" Threaded rod, 1/8" threading.      |
+|   1 | 3/8" x 12" ACME Threaded rod, 1/8" threading. |
 |   2 | M3x15 Socket Screws.                          |
 |   6 | M3x10 Socket Screws.                          |
 |   6 | M3 Washers.                                   |
