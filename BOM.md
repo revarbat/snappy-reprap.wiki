@@ -32,8 +32,8 @@ _(**TODO:** Add links to places to buy these.)_
 |   1 | J-Head Extruder hot end w/heater, thermistor.  |  ~$35
 
 
-Hardware for Cartesian Frame
-----------------------------
+Hardware
+--------
 You'll need the following Hardware to build the cartesian frame:
 
 | Qty | Description                                   | Total Cost
@@ -45,11 +45,6 @@ You'll need the following Hardware to build the cartesian frame:
 |   6 | M2x15 Socket Screws.                          |
 |   6 | M2 Nuts.                                      |
 |   ? | Plastic Filament.                             |
-
-
-Hardware for Extruder
----------------------
-_**TBD**_
 
 
 Printed Parts
