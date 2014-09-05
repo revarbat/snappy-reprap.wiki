@@ -32,26 +32,30 @@ _(**TBW:** Add links to places to buy these.)_
 |   1 | J-Head Extruder hot end w/heater, thermistor.  |  ~$35
 
 
-Hardware
---------
-You'll need the following Hardware:
+Hardware for Cartesian Frame
+----------------------------
+You'll need the following Hardware to build the cartesian frame:
 
 | Qty | Description
 |----:|----------------------------------------------------
-|   1 | Threaded rod, 300mm x 8mm.
-|   1 | Nut, 8mm.
-|   2 | M3x15 Socket Screws. 
-|  18 | M3x10 Socket Screws.
+|   1 | 3/8" x 12" Threaded rod, 1/8" threading.
+|   2 | M3x15 Socket Screws.
+|   6 | M3x10 Socket Screws.
+|   6 | M3 Washers.
+| 2Kg | Plastic Filament. _(**TODO:** determine amount.)_
+
+
+Hardware for Extruder
+---------------------
+_(**TBC: incomplete**)_
+
+| Qty | Description
+|----:|----------------------------------------------------
 |   4 | M3 Nuts.
-|  16 | M3 Washers.
 |   6 | M2x15 Socket Screws.
 |   6 | M2 Nuts.
-|   1 | Spring.  _(**TODO:** determine size)_
-|   2 | M3x20? socket screws. _(**TODO:** determine size)_
-|   2 | M3x20? countersunk screws. _(**TODO:** determine size)_
-|   1 | Extruder Drive Gear.
 |   1 | M2 Extruder drive gear set screw.
-| 2Kg | Plastic Filament. _(**TODO:** determine amount.)_
+|   1 | Extruder Drive Gear.
 
 
 Printed Parts
