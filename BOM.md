@@ -28,7 +28,7 @@ _(**TODO:** Add links to places to buy these.)_
 |   1 | Sanguinolulu controller electronics.           |  ~$60
 |   3 | Mechanical End-stops and wiring.               |  ~$ 5
 |   3 | NEMA17 Stepper Motors, Less than 35mm length   |  ~$45
-|   1 | NEMA17 Stepper Motor, High Torque.             |  ~$20
+|   1 | NEMA17 Stepper Motor, High Torque.             |  ~$15
 |   1 | J-Head Extruder hot end w/heater, thermistor.  |  ~$35
 
 
@@ -36,15 +36,15 @@ Hardware
 --------
 You'll need the following Hardware to build the cartesian frame:
 
-| Qty | Description                                   | Total Cost
-|----:|-----------------------------------------------|-----------:
-|   1 | 3/8" x 12" ACME Threaded rod, 1/8" threading. |
-|   2 | M3x15 Socket Screws.                          |
-|   6 | M3x10 Socket Screws.                          |
-|   6 | M3 Washers.                                   |
-|   6 | M2x15 Socket Screws.                          |
-|   6 | M2 Nuts.                                      |
-|   ? | Plastic Filament.                             |
+| Qty | Description                                   | Total Cost |
+|----:|-----------------------------------------------|-----------:|-----------------------------------
+|   1 | 3/8"-8 x 12" ACME Threaded rod.               |      $8.86 | http://www.mcmaster.com/#98935a706
+|   2 | M3x15 Socket Screws.                          |            |
+|   6 | M3x10 Socket Screws.                          |            |
+|   6 | M3 Washers.                                   |            |
+|   6 | M2x15 Socket Screws.                          |            |
+|   6 | M2 Nuts.                                      |            |
+|   ? | Plastic Filament.                             |            |
 
 
 Printed Parts
