@@ -12,8 +12,8 @@ You will need the following tools to assemble this printer.
 |   1 | 3mm hex allen wrench.
 |   1 | Small flathead screwdriver.
 |   1 | Small phillips screwdriver.
-|   1 | Small needle-nose pliers
-|   1 | Medium-Grit Sandpaper.
+|   1 | Small needle-nose pliers.
+|   1 | Multimeter for checking wiring.
 |   1 | Possibly cyanoacrylate glue. (super-glue)
 
 
