@@ -53,7 +53,7 @@ You will need to print out the following parts:
 
 | Qty | Name                | File                            | Image
 |----:|---------------------|---------------------------------|----------------------------
-|   1 | Slop Calibration    | slop_calibration_parts.stl      | ![](slop_calibration_parts.png)     
+|   1 | Slop Calibrator     | slop_calibration_parts.stl      | ![](slop_calibration_parts.png)     
 |   1 | Cantilever Joint    | cantilever_joint_part.stl       | ![](cantilever_joint_part.png)      
 |   1 | Drive Gears         | drive_gear_parts.stl            | ![](drive_gear_parts.png)           
 |   1 | Extruder Platform   | extruder_mount_part.stl         | ![](extruder_mount_part.png)        
