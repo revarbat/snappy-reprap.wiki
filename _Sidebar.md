@@ -1,1 +1,1 @@
-[![Snappy Rendering](https://github.com/revarbat/snappy-reprap/wiki/snappy_anim_small.gif)](https://github.com/revarbat/snappy-reprap/wiki/Rendering)
+[![Snappy Rendering](https://github.com/revarbat/snappy-reprap/wiki/snappy_small.png)](https://github.com/revarbat/snappy-reprap/wiki/Rendering)
