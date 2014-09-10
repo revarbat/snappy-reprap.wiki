@@ -51,23 +51,25 @@ Printed Parts
 -------------
 You will need to print out the following parts:
 
-| Qty | Part File
-|----:|------------------------------------
-|   1 | slop_calibration_parts.stl
-|   1 | drive_gear_parts.stl
-|   1 | extruder_mount_part.stl
-|   1 | lifter_nut_cap_part.stl _or_ lifter_nut_part.stl
-|   1 | lifter_rod_coupler_part.stl
-|   1 | motor_mount_plate_parts.stl
-|   2 | rail_with_motor_mount_part.stl
-|   4 | rails_end_part.stl
-|   6 | rails_part.stl
-|   1 | roller_cap_parts.stl
-|   2 | roller_parts.stl
-|   3 | sled_end_parts.stl
-|   2 | support_leg_part.stl
-|   2 | xy_joiner_parts.stl
-|   4 | xy_sled_part.stl
-|   1 | yz_joiner_part.stl
-|   1 | z_platform_joint_part.stl
-|   1 | z_sled_part.stl
+| Qty | Name                | File                            | Image
+|----:|---------------------|---------------------------------|----------------------------
+|   1 | Slop Calibration    | slop_calibration_parts.stl      | ![](slop_calibration_parts.png)     
+|   1 | Cantilever Joint    | cantilever_joint_part.stl       | ![](cantilever_joint_part.png)      
+|   1 | Drive Gears         | drive_gear_parts.stl            | ![](drive_gear_parts.png)           
+|   1 | Extruder Platform   | extruder_mount_part.stl         | ![](extruder_mount_part.png)        
+|   1 | Lifter Nuts         | lifter_nut_part.stl             | ![](lifter_nut_part.png)            
+|   1 | Lifter Nut Caps     | lifter_nut_cap_part.stl         | ![](lifter_nut_cap_part.png)        
+|   1 | Lifter Rod Coupler  | lifter_rod_coupler_part.stl     | ![](lifter_rod_coupler_part.png)    
+|   1 | Motor Mount Plates  | motor_mount_plate_parts.stl     | ![](motor_mount_plate_parts.png)    
+|   2 | Rail Motor Segment  | rail_with_motor_mount_part.stl  | ![](rail_with_motor_mount_part.png) 
+|   4 | Rail Endcap         | rails_end_part.stl              | ![](rails_end_part.png)             
+|   6 | Rail Segment        | rails_part.stl                  | ![](rails_part.png)                 
+|   1 | Roller Caps         | roller_cap_parts.stl            | ![](roller_cap_parts.png)           
+|   2 | Rollers             | roller_parts.stl                | ![](roller_parts.png)               
+|   3 | Sled Endcaps        | sled_end_parts.stl              | ![](sled_end_parts.png)             
+|   2 | Support Legs        | support_leg_part.stl            | ![](support_leg_part.png)           
+|   2 | X-Y Joiner          | xy_joiner_parts.stl             | ![](xy_joiner_parts.png)            
+|   4 | X/Y Sled            | xy_sled_part.stl                | ![](xy_sled_part.png)               
+|   1 | Y-Z Joiner          | yz_joiner_part.stl              | ![](yz_joiner_part.png)             
+|   1 | Z Sled              | z_sled_part.stl                 | ![](z_sled_part.png)                
+
