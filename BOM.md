@@ -53,7 +53,7 @@ You will need to print out the following parts:
 
 | Qty | Name                | File                                                                                                                    | Image
 |----:|---------------------|-------------------------------------------------------------------------------------------------------------------------|----------------------------
-|   1 | Slop Calibration    | [slop_calibrator_parts.stl](https://github.com/revarbat/snappy-reprap/blob/master/STLs/slop_calibrator_parts.stl)       | ![](slop_calibrator_parts.png)
+|   1 | Slop Calibrator     | [slop_calibrator_parts.stl](https://github.com/revarbat/snappy-reprap/blob/master/STLs/slop_calibrator_parts.stl)       | ![](slop_calibrator_parts.png)
 |   1 | Cantilever Joint    | [cantilever_joint_parts.stl](https://github.com/revarbat/snappy-reprap/blob/master/STLs/cantilever_joint_parts.stl)     | ![](cantilever_joint_parts.png)
 |   1 | Drive Gears         | [drive_gear_parts.stl](https://github.com/revarbat/snappy-reprap/blob/master/STLs/drive_gear_parts.stl)                 | ![](drive_gear_parts.png)
 |   1 | Extruder Platform   | [extruder_platform_parts.stl](https://github.com/revarbat/snappy-reprap/blob/master/STLs/extruder_platform_parts.stl)   | ![](extruder_platform_parts.png)
