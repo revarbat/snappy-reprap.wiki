@@ -53,7 +53,7 @@ You will need to print out the following parts:
 
 | Qty | Part File
 |----:|------------------------------------
-|   1 | tolerances_test_part.stl
+|   1 | slop_calibration_parts.stl
 |   1 | drive_gear_parts.stl
 |   1 | extruder_mount_part.stl
 |   1 | lifter_nut_cap_part.stl OR lifter_nut_part.stl
