@@ -56,7 +56,7 @@ You will need to print out the following parts:
 |   1 | slop_calibration_parts.stl
 |   1 | drive_gear_parts.stl
 |   1 | extruder_mount_part.stl
-|   1 | lifter_nut_cap_part.stl OR lifter_nut_part.stl
+|   1 | lifter_nut_cap_part.stl _or_ lifter_nut_part.stl
 |   1 | lifter_rod_coupler_part.stl
 |   1 | motor_mount_plate_parts.stl
 |   2 | rail_with_motor_mount_part.stl
