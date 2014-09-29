@@ -64,8 +64,6 @@ You will need to print out the following parts:
 |   2 | Rail Motor Segment  | [rail_motor_segment_parts.stl](https://github.com/revarbat/snappy-reprap/blob/master/STLs/rail_motor_segment_parts.stl) | ![](rail_motor_segment_parts.png)
 |   4 | Rail Endcap         | [rail_endcap_parts.stl](https://github.com/revarbat/snappy-reprap/blob/master/STLs/rail_endcap_parts.stl)               | ![](rail_endcap_parts.png)
 |   6 | Rail Segment        | [rail_segment_parts.stl](https://github.com/revarbat/snappy-reprap/blob/master/STLs/rail_segment_parts.stl)             | ![](rail_segment_parts.png)
-|   1 | Roller Caps         | [roller_cap_parts.stl](https://github.com/revarbat/snappy-reprap/blob/master/STLs/roller_cap_parts.stl)                 | ![](roller_cap_parts.png)
-|   2 | Rollers             | [roller_parts.stl](https://github.com/revarbat/snappy-reprap/blob/master/STLs/roller_parts.stl)                         | ![](roller_parts.png)
 |   3 | Sled Endcaps        | [sled_endcap_parts.stl](https://github.com/revarbat/snappy-reprap/blob/master/STLs/sled_endcap_parts.stl)               | ![](sled_endcap_parts.png)
 |   2 | Support Legs        | [support_leg_parts.stl](https://github.com/revarbat/snappy-reprap/blob/master/STLs/support_leg_parts.stl)               | ![](support_leg_parts.png)
 |   2 | X-Y Joiner          | [xy_joiner_parts.stl](https://github.com/revarbat/snappy-reprap/blob/master/STLs/xy_joiner_parts.stl)                   | ![](xy_joiner_parts.png)
