@@ -51,22 +51,22 @@ Printed Parts
 -------------
 You will need to print out the following parts:
 
-| Qty | Name                | File                                                                                                                    | Image
-|----:|---------------------|-------------------------------------------------------------------------------------------------------------------------|----------------------------
-|   1 | Slop Calibrator     | [slop_calibrator_parts.stl](https://github.com/revarbat/snappy-reprap/blob/master/STLs/slop_calibrator_parts.stl)       | ![](slop_calibrator_parts.png)
-|   3 | Rail Motor Segment  | [rail_motor_segment_parts.stl](https://github.com/revarbat/snappy-reprap/blob/master/STLs/rail_motor_segment_parts.stl) | ![](rail_motor_segment_parts.png)
-|   6 | Rail Segment        | [rail_segment_parts.stl](https://github.com/revarbat/snappy-reprap/blob/master/STLs/rail_segment_parts.stl)             | ![](rail_segment_parts.png)
-|   1 | Motor Mount Plates  | [motor_mount_plate_parts.stl](https://github.com/revarbat/snappy-reprap/blob/master/STLs/motor_mount_plate_parts.stl)   | ![](motor_mount_plate_parts.png)
-|   1 | Drive Gears         | [drive_gear_parts.stl](https://github.com/revarbat/snappy-reprap/blob/master/STLs/drive_gear_parts.stl)                 | ![](drive_gear_parts.png)
-|   6 | Sled                | [sled_parts.stl](https://github.com/revarbat/snappy-reprap/blob/master/STLs/sled_parts.stl)                             | ![](sled_parts.png)
-|   3 | Sled Endcaps        | [sled_endcap_parts.stl](https://github.com/revarbat/snappy-reprap/blob/master/STLs/sled_endcap_parts.stl)               | ![](sled_endcap_parts.png)
-|   2 | X-Y Joiner          | [xy_joiner_parts.stl](https://github.com/revarbat/snappy-reprap/blob/master/STLs/xy_joiner_parts.stl)                   | ![](xy_joiner_parts.png)
-|   4 | Rail Endcap         | [rail_endcap_parts.stl](https://github.com/revarbat/snappy-reprap/blob/master/STLs/rail_endcap_parts.stl)               | ![](rail_endcap_parts.png)
-|   1 | Y-Z Joiner          | [yz_joiner_parts.stl](https://github.com/revarbat/snappy-reprap/blob/master/STLs/yz_joiner_parts.stl)                   | ![](yz_joiner_parts.png)
-|   2 | Support Legs        | [support_leg_parts.stl](https://github.com/revarbat/snappy-reprap/blob/master/STLs/support_leg_parts.stl)               | ![](support_leg_parts.png)
-|   1 | Cantilever Joint    | [cantilever_joint_parts.stl](https://github.com/revarbat/snappy-reprap/blob/master/STLs/cantilever_joint_parts.stl)     | ![](cantilever_joint_parts.png)
-|   1 | Cantilever Arm      | [cantilever_arm_parts.stl](https://github.com/revarbat/snappy-reprap/blob/master/STLs/cantilever_arm_parts.stl)         | ![](cantilever_arm_parts.png)
-|   1 | Extruder Platform   | [extruder_platform_parts.stl](https://github.com/revarbat/snappy-reprap/blob/master/STLs/extruder_platform_parts.stl)   | ![](extruder_platform_parts.png)
-|   1 | Extruder Fan Shroud | [extruder_fan_shroud.stl](https://github.com/revarbat/snappy-reprap/blob/master/STLs/extruder_fan_shroud.stl)           | ![](extruder_fan_shroud.png)
-|   1 | Cable Chain Links   | [cable_chain_link_parts.stl](https://github.com/revarbat/snappy-reprap/blob/master/STLs/cable_chain_link_parts.stl)     | ![](cable_chain_link_parts.png)
+| Qty | Name                | File                                                                                                                      | Image
+|----:|---------------------|---------------------------------------------------------------------------------------------------------------------------|----------------------------
+|   1 | Slop Calibrator     | [slop_calibrator_parts.stl](https://github.com/revarbat/snappy-reprap/blob/master/STLs/slop_calibrator_parts.stl)         | ![](slop_calibrator_parts.png)
+|   3 | Rail Motor Segment  | [rail_motor_segment_parts.stl](https://github.com/revarbat/snappy-reprap/blob/master/STLs/rail_motor_segment_parts.stl)   | ![](rail_motor_segment_parts.png)
+|   6 | Rail Segment        | [rail_segment_parts.stl](https://github.com/revarbat/snappy-reprap/blob/master/STLs/rail_segment_parts.stl)               | ![](rail_segment_parts.png)
+|   1 | Motor Mount Plates  | [motor_mount_plate_parts.stl](https://github.com/revarbat/snappy-reprap/blob/master/STLs/motor_mount_plate_parts.stl)     | ![](motor_mount_plate_parts.png)
+|   1 | Drive Gears         | [drive_gear_parts.stl](https://github.com/revarbat/snappy-reprap/blob/master/STLs/drive_gear_parts.stl)                   | ![](drive_gear_parts.png)
+|   6 | Sled                | [sled_parts.stl](https://github.com/revarbat/snappy-reprap/blob/master/STLs/sled_parts.stl)                               | ![](sled_parts.png)
+|   3 | Sled Endcaps        | [sled_endcap_parts.stl](https://github.com/revarbat/snappy-reprap/blob/master/STLs/sled_endcap_parts.stl)                 | ![](sled_endcap_parts.png)
+|   2 | X-Y Joiner          | [xy_joiner_parts.stl](https://github.com/revarbat/snappy-reprap/blob/master/STLs/xy_joiner_parts.stl)                     | ![](xy_joiner_parts.png)
+|   4 | Rail Endcap         | [rail_endcap_parts.stl](https://github.com/revarbat/snappy-reprap/blob/master/STLs/rail_endcap_parts.stl)                 | ![](rail_endcap_parts.png)
+|   1 | Y-Z Joiner          | [yz_joiner_parts.stl](https://github.com/revarbat/snappy-reprap/blob/master/STLs/yz_joiner_parts.stl)                     | ![](yz_joiner_parts.png)
+|   2 | Support Legs        | [support_leg_parts.stl](https://github.com/revarbat/snappy-reprap/blob/master/STLs/support_leg_parts.stl)                 | ![](support_leg_parts.png)
+|   1 | Cantilever Joint    | [cantilever_joint_parts.stl](https://github.com/revarbat/snappy-reprap/blob/master/STLs/cantilever_joint_parts.stl)       | ![](cantilever_joint_parts.png)
+|   1 | Cantilever Arm      | [cantilever_arm_parts.stl](https://github.com/revarbat/snappy-reprap/blob/master/STLs/cantilever_arm_parts.stl)           | ![](cantilever_arm_parts.png)
+|   1 | Extruder Platform   | [extruder_platform_parts.stl](https://github.com/revarbat/snappy-reprap/blob/master/STLs/extruder_platform_parts.stl)     | ![](extruder_platform_parts.png)
+|   1 | Extruder Fan Shroud | [extruder_fan_shroud_parts.stl](https://github.com/revarbat/snappy-reprap/blob/master/STLs/extruder_fan_shroud_parts.stl) | ![](extruder_fan_shroud_parts.png)
+|   1 | Cable Chain Links   | [cable_chain_link_parts.stl](https://github.com/revarbat/snappy-reprap/blob/master/STLs/cable_chain_link_parts.stl)       | ![](cable_chain_link_parts.png)
 
