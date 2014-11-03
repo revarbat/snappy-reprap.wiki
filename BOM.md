@@ -8,9 +8,7 @@ You will need the following tools to assemble this printer.
 
 | Qty | Description
 |----:|----------------------------------------------------
-|   1 | 2mm hex allen wrench.
 |   1 | 3mm hex allen wrench.
-|   1 | Small flathead screwdriver.
 |   1 | Small phillips screwdriver.
 |   1 | Small needle-nose pliers.
 |   1 | Multimeter for checking wiring.
@@ -31,7 +29,7 @@ _(**TODO:** Add links to places to buy these.)_
 |   1 | NEMA17 Stepper Motor, High Torque.             |  ~$15
 |   1 | J-Head Extruder hot end w/heater, thermistor.  |  ~$35
 |   1 | Borosilicate glass build platform.             |     ?
-|   1 | Optional Heated Build Platform.                |     ?
+|   1 | Heated Build Platform. (optional)              |     ?
 
 
 Hardware
@@ -71,4 +69,3 @@ You will need to print out the following parts:
 |   1 | Extruder Platform   | [extruder_platform_parts.stl](https://github.com/revarbat/snappy-reprap/blob/master/STLs/extruder_platform_parts.stl)     | ![](extruder_platform_parts.png)
 |   1 | Extruder Fan Shroud | [extruder_fan_shroud_parts.stl](https://github.com/revarbat/snappy-reprap/blob/master/STLs/extruder_fan_shroud_parts.stl) | ![](extruder_fan_shroud_parts.png)
 |   1 | Cable Chain Links   | [cable_chain_link_parts.stl](https://github.com/revarbat/snappy-reprap/blob/master/STLs/cable_chain_link_parts.stl)       | ![](cable_chain_link_parts.png)
-
