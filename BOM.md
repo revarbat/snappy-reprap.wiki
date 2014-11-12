@@ -68,4 +68,6 @@ You will need to print out the following parts:
 |   1 | Cantilever Arm ([download](https://github.com/revarbat/snappy-reprap/blob/master/STLs/cantilever_arm_parts.stl))           | ![](cantilever_arm_parts.png)
 |   1 | Extruder Platform ([download](https://github.com/revarbat/snappy-reprap/blob/master/STLs/extruder_platform_parts.stl))     | ![](extruder_platform_parts.png)
 |   1 | Extruder Fan Shroud ([download](https://github.com/revarbat/snappy-reprap/blob/master/STLs/extruder_fan_shroud_parts.stl)) | ![](extruder_fan_shroud_parts.png)
-|   1 | Cable Chain Links ([download](https://github.com/revarbat/snappy-reprap/blob/master/STLs/cable_chain_link_parts.stl))      | ![](cable_chain_link_parts.png)
+|   2 | Cable Chain Links ([download](https://github.com/revarbat/snappy-reprap/blob/master/STLs/cable_chain_link_parts.stl))      | ![](cable_chain_link_parts.png)
+
+
