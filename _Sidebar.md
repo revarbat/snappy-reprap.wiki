@@ -3,7 +3,6 @@ Quick Links:
 * [Bill Of Materials](BOM)
 * [Generating STL Files](Make)
 * [Printer Assembly](Assembly)
-* [Printer Model Renderings](Rendering)
 
 --
 
