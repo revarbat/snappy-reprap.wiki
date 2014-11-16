@@ -2,7 +2,7 @@ Quick Links:
 * [Wiki Home](Home)
 * [Bill Of Materials](BOM)
 * [Generating Model Files](Make)
-* [Printer Assembly](Assembly)
+* [Assembly Instructions](Assembly)
 
 --
 
