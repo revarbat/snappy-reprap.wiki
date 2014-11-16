@@ -1,9 +1,9 @@
 Quick Links:
-* [Home](Home)
-* [BOM](BOM)
-* [Make](Make)
-* [Assembly](Assembly)
-* [Rendering](Rendering)
+* [Wiki Home](Home)
+* [Bill Of Materials](BOM)
+* [Generating STL Files](Make)
+* [Printer Assembly](Assembly)
+* [Printer Model Renderings](Rendering)
 
 --
 
