@@ -61,6 +61,7 @@ You will need to print out the following parts:
 |   6 | Sled ([download](https://github.com/revarbat/snappy-reprap/blob/master/STLs/sled_parts.stl))                             | ![](sled_parts.png)
 |   3 | Sled Endcaps ([download](https://github.com/revarbat/snappy-reprap/blob/master/STLs/sled_endcap_parts.stl))              | ![](sled_endcap_parts.png)
 |   2 | X-Y Joiner ([download](https://github.com/revarbat/snappy-reprap/blob/master/STLs/xy_joiner_parts.stl))                  | ![](xy_joiner_parts.png)
+|   1 | Cable-Chain Mounts ([download](https://github.com/revarbat/snappy-reprap/blob/master/STLs/cable_chain_mount_parts.stl))  | ![](cable_chain_mount_parts.png)
 |   1 | Platform Supports ([download](https://github.com/revarbat/snappy-reprap/blob/master/STLs/platform_support_parts.stl))    | ![](platform_support_parts.png)
 |   4 | Rail Endcap ([download](https://github.com/revarbat/snappy-reprap/blob/master/STLs/rail_endcap_parts.stl))               | ![](rail_endcap_parts.png)
 |   1 | Y-Z Joiner ([download](https://github.com/revarbat/snappy-reprap/blob/master/STLs/yz_joiner_parts.stl))                  | ![](yz_joiner_parts.png)
