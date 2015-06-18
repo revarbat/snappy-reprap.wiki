@@ -5,7 +5,9 @@ For all platforms, you will need to have OpenSCAD installed. You can download Op
 
 OS X:
 -----
-Under OS X, you shouldn't need to change the Makefile.  It should set $OPENSCAD as:
+Under OS X, you'll need to make sure you have the Xcode command-line tools installed first.  You can get them by installing Xcode from the App Store.
+
+You shouldn't need to change the Makefile.  It should set $OPENSCAD as:
 ```
 OPENSCAD=/Applications/OpenSCAD.app/Contents/MacOS/OpenSCAD
 ```
@@ -36,5 +38,4 @@ You _might_ be able to run the makefile under CygWin, if you set $OPENSCAD to so
 ```
 OPENSCAD="/Program Files/OpenSCAD/openscad.exe"
 ```
-
 
