@@ -22,6 +22,18 @@ The basic design is still being worked on, and is subject to major changes.
 Updates
 -------
 
+**2015-06-25**
+
+New design uses two lifter rods and two rails for the Z axis instead of the previous single-sided cantilever design.  Hopefully this will eliminate most of the wobble.
+
+--
+
+**2015-01-??**
+
+The direct drive design for the Z axis did not work at all.  Gearing down the Z axis seems like a very error prone design, upon further thought.  Back to the drawing board.
+
+--
+
 **2014-10-31**
 
 I've assembled a prototype Snappy RepRep, and was able to run it through some motion tests.  It works!  Mostly.  The Z axis wobbles a hell of a lot with the lifter screw, so I'm abandoning that design, and will try a direct drive approach.  I was able to turn the printer on it's side, and it was still able to drive the X and Y axes against gravity, so I think that should work for the Z axis as well.  If tests prove otherwise, I can always try gearing down the Z Axis.
