@@ -63,7 +63,7 @@ You will need to print out the following parts:
 |   2 | Sled Endcaps ([download](https://github.com/revarbat/snappy-reprap/blob/master/STLs/sled_endcap_parts.stl))                     | ![](sled_endcap_parts.png)
 |   1 | Platform Supports ([download](https://github.com/revarbat/snappy-reprap/blob/master/STLs/platform_support_parts.stl))           | ![](platform_support_parts.png)
 |   2 | Rail Endcap ([download](https://github.com/revarbat/snappy-reprap/blob/master/STLs/rail_endcap_parts.stl))                      | ![](rail_endcap_parts.png)
-|   2 | Y-Z Bottom Joiner ([download](https://github.com/revarbat/snappy-reprap/blob/master/STLs/yz_bottom_joiner_parts.stl))           | ![](yz_bottom_joiner_parts.png)
+|   2 | Y-Z Bottom Joiner ([download](https://github.com/revarbat/snappy-reprap/blob/master/STLs/yz_joiner_parts.stl))                  | ![](yz_joiner_parts.png)
 |   4 | Support Legs ([download](https://github.com/revarbat/snappy-reprap/blob/master/STLs/support_leg_parts.stl))                     | ![](support_leg_parts.png)
 |   2 | Rail Z Motor Segment ([download](https://github.com/revarbat/snappy-reprap/blob/master/STLs/rail_z_motor_segment_parts.stl))    | ![](rail_z_motor_segment_parts.png)
 |   2 | Lifter Rod Coupler ([download](https://github.com/revarbat/snappy-reprap/blob/master/STLs/lifter_rod_coupler_parts.stl))        | ![](lifter_rod_coupler_parts.png)
@@ -71,9 +71,6 @@ You will need to print out the following parts:
 |   2 | Z Struts ([download](https://github.com/revarbat/snappy-reprap/blob/master/STLs/z_strut_parts.stl))                             | ![](z_strut_parts.png)
 |   1 | Extruder Platform ([download](https://github.com/revarbat/snappy-reprap/blob/master/STLs/extruder_platform_parts.stl))          | ![](extruder_platform_parts.png)
 |   1 | Fan Shroud ([download](https://github.com/revarbat/snappy-reprap/blob/master/STLs/fan_shroud_parts.stl))                        | ![](fan_shroud_parts.png)
-|   2 | Y-Z Top Joiner ([download](https://github.com/revarbat/snappy-reprap/blob/master/STLs/yz_top_joiner_parts.stl))                 | ![](yz_top_joiner_parts.png)
-|   2 | Bridge Segment ([download](https://github.com/revarbat/snappy-reprap/blob/master/STLs/bridge_segment_parts.stl))                | ![](bridge_segment_parts.png)
-|   1 | Bridge Center Segment ([download](https://github.com/revarbat/snappy-reprap/blob/master/STLs/bridge_center_parts.stl))          | ![](bridge_center_parts.png)
 |   2 | Cable Chain Links ([download](https://github.com/revarbat/snappy-reprap/blob/master/STLs/cable_chain_link_parts.stl))           | ![](cable_chain_link_parts.png)
 |   1 | Cable-Chain Mounts ([download](https://github.com/revarbat/snappy-reprap/blob/master/STLs/cable_chain_mount_parts.stl))         | ![](cable_chain_mount_parts.png)
 
