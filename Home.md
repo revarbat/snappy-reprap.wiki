@@ -16,11 +16,19 @@ Links of Interest
 
 Project Status
 --------------
-The basic design is still being worked on, and is subject to major changes.
+A working design has been found!  Now just undergoing tweaks.
 
 
 Updates
 -------
+
+**2015-07-03**
+
+Success!  I was able to get clean full motion from the dual tower design.  Now if only my extruder weren't clogged.
+
+![Dual Tower Photo](https://raw.githubusercontent.com/wiki/revarbat/snappy-reprap/tower_build.jpg)
+
+--
 
 **2015-06-25**
 
