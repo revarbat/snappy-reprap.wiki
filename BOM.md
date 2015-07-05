@@ -24,8 +24,7 @@ You'll need controller electronics to drive the snappy.  Here's what I recommend
 |   1 | ATX Power Supply, 200 Watts or more.           |  ~$20
 |   1 | Controller electronics. (SanguinoLolu)         |  ~$60
 |   3 | Mechanical End-stops and wiring.               |  ~$ 5
-|   4 | NEMA17 Stepper Motors, Less than 40mm length   |  ~$45
-|   1 | NEMA17 Stepper Motor, High Torque.             |  ~$15
+|   5 | NEMA17 Stepper Motors, 40mm length, 1m cable   |  ~$65
 |   1 | J-Head Extruder hot end w/heater, thermistor.  |  ~$35
 |   1 | Heated Build Platform. (optional)              |  ~$ 9
 
