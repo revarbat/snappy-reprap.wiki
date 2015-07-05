@@ -12,6 +12,7 @@ You will need the following tools to assemble this printer.
 |   1 | Small phillips screwdriver.
 |   1 | Small needle-nose pliers.
 |   1 | Multimeter for checking wiring.
+|   1 | Small rubber mallet.
 |   1 | Optional cyanoacrylate glue. (super-glue)
 
 
