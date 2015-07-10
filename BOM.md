@@ -67,6 +67,7 @@ You will need to print out the following parts:
 |   4 | Support Legs ([download](https://github.com/revarbat/snappy-reprap/blob/master/STLs/support_leg_parts.stl))                     | ![](support_leg_parts.png)
 |   2 | Rail Z Motor Segment ([download](https://github.com/revarbat/snappy-reprap/blob/master/STLs/rail_z_motor_segment_parts.stl))    | ![](rail_z_motor_segment_parts.png)
 |   2 | Lifter Rod Coupler ([download](https://github.com/revarbat/snappy-reprap/blob/master/STLs/lifter_rod_coupler_parts.stl))        | ![](lifter_rod_coupler_parts.png)
+|   2 | Lifter Rod Lock Nuts ([download](https://github.com/revarbat/snappy-reprap/blob/master/STLs/lifter_lock_nut_parts.stl))         | ![](lifter_lock_nut_parts.png)
 |   2 | Z Sled ([download](https://github.com/revarbat/snappy-reprap/blob/master/STLs/z_sled_parts.stl))                                | ![](z_sled_parts.png)
 |   2 | Z Struts ([download](https://github.com/revarbat/snappy-reprap/blob/master/STLs/z_strut_parts.stl))                             | ![](z_strut_parts.png)
 |   1 | Extruder Platform ([download](https://github.com/revarbat/snappy-reprap/blob/master/STLs/extruder_platform_parts.stl))          | ![](extruder_platform_parts.png)
