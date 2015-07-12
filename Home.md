@@ -22,6 +22,14 @@ A working design has been found!  Now just undergoing tweaks.
 Updates
 -------
 
+**2015-07-12**
+
+It's Alive!  Mwahahahaha!
+
+[![Snappy-RepRap Printing Printer Parts](http://img.youtube.com/vi/3KJbrb0P8jQ/0.jpg)](http://youtu.be/3KJbrb0P8jQ)
+
+--
+
 **2015-07-03**
 
 Success!  I was able to get clean full motion from the dual tower design.  Now if only my extruder weren't clogged.
