@@ -33,14 +33,15 @@ Qty  | Description                        | Total Cost
    6 | M2.5 nuts                          |
    2 | 12" x 3/8"-8 Acme Threaded Rod     |       ~$16
 2Kg? | Plastic Filament.                  |       ~$90
+   1 | Extruder Drive Gear                |       ~$ 4
    1 | Borosilicate glass build platform. |       ~$30
    4 | Mini binder clips.                 |
    1 | Mineral oil for lubrication.       |       ~$ 5
 
 ## Total Cost
 Not counting shipping costs, time, and labor.
-- Approx. $305 without Heated Bed.
-- Approx. $320 with Heated Bed.
+- Approx. $315 without Heated Bed.
+- Approx. $330 with Heated Bed.
 
 ## Printed Parts
 You will need to print out the following parts:
