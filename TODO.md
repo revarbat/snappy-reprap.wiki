@@ -1,7 +1,6 @@
 TODO:
------
-* Extruder base for J-head.
-* Minimalist Mk7-esque Extruder Parts.
-* Motherboard mounts.
-* Reduce slider-to-rail gap by a few mm, to fit RAMBo inside rail segment.
+====
+
+- Screwless RAMPS motherboard mount.
+- Screwless mounts for limit switches.
 
