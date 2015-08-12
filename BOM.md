@@ -23,7 +23,7 @@ Qty | Description                                     | Total Cost
   3 | Mechanical End-stops and wiring.                |       ~$ 5
   5 | NEMA17 Stepper Motors, 40mm length, 1m cable    |       ~$65
   1 | J-Head Extruder hot end w/heater, thermistor.   |       ~$32
-  1 | 40mm 12v 2-pin cooling fan.                     |       ~$ 2
+  2 | 40mm 12v 2-pin cooling fan.                     |       ~$ 2
   1 | Heated Build Platform. (optional)               |       ~$ 9
 
 ## Hardware
@@ -70,8 +70,9 @@ Qty | Name                                                                      
   1 | J-Head Extruder Platform ([download](https://github.com/revarbat/snappy-reprap/blob/master/STLs/jhead_platform_parts.stl))      | ![](jhead_platform_parts.png)
   1 | Extruder Motor Clip ([download](https://github.com/revarbat/snappy-reprap/blob/master/STLs/extruder_motor_clip_parts.stl))      | ![](extruder_motor_clip_parts.png)
   1 | Extruder Idler ([download](https://github.com/revarbat/snappy-reprap/blob/master/STLs/extruder_idler_parts.stl))                | ![](extruder_idler_parts.png)
-  1 | Fan Shroud ([download](https://github.com/revarbat/snappy-reprap/blob/master/STLs/fan_shroud_parts.stl))                        | ![](fan_shroud_parts.png)
-  1 | Fan Clip ([download](https://github.com/revarbat/snappy-reprap/blob/master/STLs/fan_clip_parts.stl))                            | ![](fan_clip_parts.png)
+  1 | Extruder Fan Shroud ([download](https://github.com/revarbat/snappy-reprap/blob/master/STLs/extruder_fan_shroud_parts.stl))      | ![](extruder_fan_shroud_parts.png)
+  1 | Extruder Fan Clip ([download](https://github.com/revarbat/snappy-reprap/blob/master/STLs/extruder_fan_clip_parts.stl))          | ![](extruder_fan_clip_parts.png)
+  1 | Cooling Fan Shroud ([download](https://github.com/revarbat/snappy-reprap/blob/master/STLs/cooling_fan_shroud_parts.stl))        | ![](cooling_fan_shroud_parts.png)
   1 | Spool Holder ([download](https://github.com/revarbat/snappy-reprap/blob/master/STLs/spool_holder_parts.stl))                    | ![](spool_holder_parts.png)
   2 | Cable Chain Links ([download](https://github.com/revarbat/snappy-reprap/blob/master/STLs/cable_chain_link_parts.stl))           | ![](cable_chain_link_parts.png)
   1 | Cable-Chain Mounts ([download](https://github.com/revarbat/snappy-reprap/blob/master/STLs/cable_chain_mount_parts.stl))         | ![](cable_chain_mount_parts.png)
