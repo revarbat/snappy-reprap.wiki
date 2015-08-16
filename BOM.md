@@ -74,6 +74,8 @@ Qty | Name                                                                      
   1 | Extruder Fan Clip ([download](https://github.com/revarbat/snappy-reprap/blob/master/STLs/extruder_fan_clip_parts.stl))          | ![](extruder_fan_clip_parts.png)
   1 | Cooling Fan Shroud ([download](https://github.com/revarbat/snappy-reprap/blob/master/STLs/cooling_fan_shroud_parts.stl))        | ![](cooling_fan_shroud_parts.png)
   1 | Spool Holder ([download](https://github.com/revarbat/snappy-reprap/blob/master/STLs/spool_holder_parts.stl))                    | ![](spool_holder_parts.png)
+  1 | RAMPS MotherBoard Mount ([download](https://github.com/revarbat/snappy-reprap/blob/master/STLs/ramps_mount_parts.stl))          | ![](ramps_mount_parts.png)
+  1 | RAMBo MotherBoard Mount ([download](https://github.com/revarbat/snappy-reprap/blob/master/STLs/rambo_mount_parts.stl))          | ![](rambo_mount_parts.png)
   2 | Cable Chain Links ([download](https://github.com/revarbat/snappy-reprap/blob/master/STLs/cable_chain_link_parts.stl))           | ![](cable_chain_link_parts.png)
   1 | Cable-Chain Mounts ([download](https://github.com/revarbat/snappy-reprap/blob/master/STLs/cable_chain_mount_parts.stl))         | ![](cable_chain_mount_parts.png)
 
