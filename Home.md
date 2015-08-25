@@ -1,7 +1,7 @@
 Welcome to the Snappy-Reprap wiki!
 ==================================
 
-A snap-together 3D printer (reprap) design that minimizes use of screws and non-printed parts.
+A snap-together, nearly screw-less 3D printer (reprap) design that minimizes use of non-printed parts.
 
 
 Links of Interest
@@ -16,11 +16,20 @@ Links of Interest
 
 Project Status
 --------------
-A working design has been found!  Now just undergoing tweaks.
+It works!  Undergoing progressive minor improvements.
 
 
 Updates
 -------
+
+**2015-08-24**
+
+Currently undergoing tweaks to improve accuracy and print quality.  Lots of iterative improvements.
+The entire design, as it exists on github at the moment, is almost entirely screw-less.  The only remaining screws are two M2.5 screws to hold the Z limit switch, a pair of ACME threaded lifter rods, and the screws holding the stepper motors and extruder hot-end together.
+
+It also occurs to me that since I am using two motors for the Z axis now, maybe I can remove the lifter rods, and can use direct rack-and-pinion drive after all.  This also would get rid of the 2 screws holding the Z axis limit switch.
+
+--
 
 **2015-07-12**
 
