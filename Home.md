@@ -25,9 +25,19 @@ Updates
 **2015-08-24**
 
 Currently undergoing tweaks to improve accuracy and print quality.  Lots of iterative improvements.
+
 The entire design, as it exists on github at the moment, is almost entirely screw-less.  The only remaining screws are two M2.5 screws to hold the Z limit switch, a pair of ACME threaded lifter rods, and the screws holding the stepper motors and extruder hot-end together.
 
-It also occurs to me that since I am using two motors for the Z axis now, maybe I can remove the lifter rods, and can use direct rack-and-pinion drive after all.  This also would get rid of the 2 screws holding the Z axis limit switch.
+It occurs to me that since I am using two motors for the Z axis anyways, I may be able to remove the lifter rods, and use direct rack-and-pinion drive.
+
+The extruder is now completely printable in PLA!
+
+![Extruder Top](https://raw.githubusercontent.com/wiki/revarbat/snappy-reprap/photos/ExtruderTop.jpg)
+![Extruder Bottom](https://raw.githubusercontent.com/wiki/revarbat/snappy-reprap/photos/ExtruderBottom.jpg)
+
+Here's the a photo of the full build so far.
+
+![Full Printer 3](https://raw.githubusercontent.com/wiki/revarbat/snappy-reprap/photos/FullPrinter3.jpg)
 
 --
 
@@ -43,7 +53,7 @@ It's Alive!  Mwahahahaha!
 
 Success!  I was able to get clean full motion from the dual tower design.  Now if only my extruder weren't clogged.
 
-![Dual Tower Photo](https://raw.githubusercontent.com/wiki/revarbat/snappy-reprap/tower_build.jpg)
+![Dual Tower Photo](https://raw.githubusercontent.com/wiki/revarbat/snappy-reprap/photos/tower_build.jpg)
 
 --
 
@@ -71,7 +81,7 @@ I've assembled a prototype Snappy RepRep, and was able to run it through some mo
 
 The eponymous snap joiners have been tested under fire!  They take a fair bit of pressure to get to snap into place, but can be joined by hand.  For this test, I connected three Z platforms together and put a hefty weight on the end. Once attached, they were solidly together, and didn't even wiggle.  Given that the rail parts used for the extruder cantilever have even larger/stronger joiners, and fewer joints are needed, I no longer worry about it holding up!
 
-![Joiner Test Image](https://raw.githubusercontent.com/wiki/revarbat/snappy-reprap/joiner_test.jpg)
+![Joiner Test Image](https://raw.githubusercontent.com/wiki/revarbat/snappy-reprap/photos/joiner_test.jpg)
 
 --
 
