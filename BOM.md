@@ -5,9 +5,6 @@ You will need the following tools to assemble this printer.
 Qty | Description
 --: | ---------------------------------------------------------
   1 | 2mm hex allen wrench.
-  1 | 3mm hex allen wrench.
-  1 | Small phillips screwdriver.
-  1 | Small needle-nose pliers.
   1 | Multimeter for checking wiring.
   1 | Small rubber mallet to help convince some parts to join.
   1 | Mineral oil for lubrication.
@@ -31,8 +28,8 @@ You'll need the following Hardware to build the cartesian frame:
 
 Qty   | Description                        | Total Cost
 ----: | ---------------------------------- | ---------:
-    6 | M2.5x20 Socket head bolts          |
-    6 | M2.5 nuts                          |
+    2 | M2.5x20 Socket head bolts          |
+    2 | M2.5 nuts                          |
     2 | 12" x 3/8"-8 Acme Threaded Rod     |       ~$16
 2.4Kg | Plastic Filament.                  |       ~$85
     1 | Extruder Drive Gear                |       ~$ 4
@@ -74,8 +71,7 @@ Qty | Name                                                                      
   1 | Extruder Fan Clip ([download](https://github.com/revarbat/snappy-reprap/blob/master/STLs/extruder_fan_clip_parts.stl))          | ![](extruder_fan_clip_parts.png)
   1 | Cooling Fan Shroud ([download](https://github.com/revarbat/snappy-reprap/blob/master/STLs/cooling_fan_shroud_parts.stl))        | ![](cooling_fan_shroud_parts.png)
   1 | Spool Holder ([download](https://github.com/revarbat/snappy-reprap/blob/master/STLs/spool_holder_parts.stl))                    | ![](spool_holder_parts.png)
-  1 | RAMPS MotherBoard Mount ([download](https://github.com/revarbat/snappy-reprap/blob/master/STLs/ramps_mount_parts.stl))          | ![](ramps_mount_parts.png)
-  1 | RAMBo MotherBoard Mount ([download](https://github.com/revarbat/snappy-reprap/blob/master/STLs/rambo_mount_parts.stl))          | ![](rambo_mount_parts.png)
+  1 | RAMPS MotherBoard Mount (optional) ([download](https://github.com/revarbat/snappy-reprap/blob/master/STLs/ramps_mount_parts.stl))          | ![](ramps_mount_parts.png)
+  1 | RAMBo MotherBoard Mount (optional) ([download](https://github.com/revarbat/snappy-reprap/blob/master/STLs/rambo_mount_parts.stl))          | ![](rambo_mount_parts.png)
   2 | Cable Chain Links ([download](https://github.com/revarbat/snappy-reprap/blob/master/STLs/cable_chain_link_parts.stl))           | ![](cable_chain_link_parts.png)
   1 | Cable-Chain Mounts ([download](https://github.com/revarbat/snappy-reprap/blob/master/STLs/cable_chain_mount_parts.stl))         | ![](cable_chain_mount_parts.png)
-
