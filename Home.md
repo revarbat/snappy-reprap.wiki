@@ -1,7 +1,7 @@
 Welcome to the Snappy-Reprap wiki!
 ==================================
 
-A snap-together, nearly screw-less 3D printer (reprap) design that minimizes use of non-printed parts.
+A cheap, snap-together, nearly screw-less 3D printer (reprap) design that minimizes use of non-printed parts.
 
 
 Links of Interest
