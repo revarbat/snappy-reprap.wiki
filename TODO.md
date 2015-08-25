@@ -1,6 +1,5 @@
 TODO:
 ====
 
-- Screwless RAMPS motherboard mount.
-- Screwless mounts for limit switches.
+- Screwless mounts for Z axis limit switche.
 
