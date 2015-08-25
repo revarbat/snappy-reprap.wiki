@@ -1,7 +1,7 @@
 Welcome to the Snappy-Reprap wiki!
 ==================================
 
-A cheap, snap-together, nearly screw-less 3D printer (reprap) design that minimizes use of non-printed parts.  Current parts cost: **$310**!
+A cheap, snap-together, nearly screw-less 3D printer (reprap) design that minimizes use of non-printed parts.  Current parts cost: **$310**! That's including the code of plastic used to print the parts!
 
 
 Links of Interest
