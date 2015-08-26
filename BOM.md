@@ -15,13 +15,13 @@ You'll need controller electronics to drive the Snappy.  Here's what I recommend
 
 Qty | Description                                     | Total Cost
 --: | ----------------------------------------------- | ---------:
-  1 | ATX Power Supply, 150 Watts or more.            |       ~$20
+  1 | Power supply, 12v, 150 Watts or better.         |       ~$20
   1 | Controller electronics. (RAMPS1.4+2560+Pololus) |       ~$45
-  3 | Mechanical End-stops and wiring.                |       ~$ 5
-  5 | NEMA17 Stepper Motors, 40mm length, 1m cable    |       ~$65
-  1 | J-Head Extruder hot end w/heater, thermistor.   |       ~$32
+  3 | Mechanical end-stops and wiring.                |       ~$ 5
+  5 | NEMA17 stepper motors, 40mm length, 1m cable    |       ~$65
+  1 | J-Head extruder hot-end w/heater, thermistor.   |       ~$32
   2 | 40mm 12v 2-pin cooling fan.                     |       ~$ 2
-  1 | Heated Build Platform. (optional)               |       ~$ 9
+  1 | Heated build platform. (optional)               |       ~$ 9
 
 ## Hardware
 You'll need the following Hardware to build the cartesian frame:
