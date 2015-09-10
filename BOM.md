@@ -25,13 +25,13 @@ Qty | Description                                     | Total Cost
 ## Hardware
 You'll need the following Hardware to build the cartesian frame:
 
-Qty   | Description                        | Total Cost
-----: | ---------------------------------- | ---------:
-2.4Kg | Plastic Filament.  (@ $35/Kg)      |       ~$85
-    1 | Extruder Drive Gear                |       ~$ 4
-    1 | 686 bearing.                       |       ~$ 1
-    1 | Borosilicate glass build platform. |       ~$30
-    4 | Mini binder clips.                 |
+Qty   | Description                                    | Total Cost
+----: | ---------------------------------------------- | ---------:
+2.4Kg | Plastic Filament.  (@ $35/Kg)                  |       ~$85
+    1 | Extruder Drive Gear                            |       ~$ 4
+    1 | 686 bearing.                                   |       ~$ 1
+    1 | Borosilicate glass build platform. (213x200mm) |       ~$30
+    4 | Mini binder clips.                             |
 
 ## Total Cost
 Not counting shipping costs, time, and labor.
@@ -67,4 +67,3 @@ Qty | Name                                                                      
   1 | RAMBo MotherBoard Mount (opt) ([download](https://github.com/revarbat/snappy-reprap/blob/master/STLs/rambo_mount_parts.stl))    | ![](rambo_mount_parts.png)
   2 | Cable Chain Links ([download](https://github.com/revarbat/snappy-reprap/blob/master/STLs/cable_chain_link_parts.stl))           | ![](cable_chain_link_parts.png)
   1 | Cable-Chain Mounts ([download](https://github.com/revarbat/snappy-reprap/blob/master/STLs/cable_chain_mount_parts.stl))         | ![](cable_chain_mount_parts.png)
-
