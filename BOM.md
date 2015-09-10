@@ -16,7 +16,7 @@ Qty | Description                                     | Total Cost
 --: | ----------------------------------------------- | ---------:
   1 | Power Supply, 120W. (300W w/ Heated Bed)        |       ~$20
   1 | Controller electronics. (RAMPS1.4+2560+Pololus) |       ~$45
-  3 | Mechanical End-stops and wiring.                |       ~$ 5
+  3 | Mechanical microswitch end-stops and wiring.    |       ~$ 5
   5 | NEMA17 Stepper Motors, 40mm length, 1m cable    |       ~$65
   1 | J-Head Extruder hot end w/heater, thermistor.   |       ~$32
   2 | 40mm 12v 2-pin cooling fan.                     |       ~$ 4
