@@ -19,7 +19,7 @@ Qty | Description                                     | Total Cost
   3 | Mechanical End-stops and wiring.                |       ~$ 5
   5 | NEMA17 Stepper Motors, 40mm length, 1m cable    |       ~$65
   1 | J-Head Extruder hot end w/heater, thermistor.   |       ~$32
-  2 | 40mm 12v 2-pin cooling fan.                     |       ~$ 2
+  2 | 40mm 12v 2-pin cooling fan.                     |       ~$ 4
   1 | Heated Build Platform. (optional)               |       ~$ 9
 
 ## Hardware
