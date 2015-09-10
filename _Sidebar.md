@@ -4,6 +4,7 @@ Quick Links:
 * [Generating Model Files](Make)
 * [Assembly Instructions](Assembly)
 * [To Do List](TODO)
+* [RepRap.org Wiki Page](http://reprap.org/wiki/Snappy)
 
 --
 
