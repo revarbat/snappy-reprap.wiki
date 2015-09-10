@@ -10,7 +10,7 @@ Qty | Description
   1 | Optional cyanoacrylate glue. (super-glue)
 
 ## Electronics
-You'll need controller electronics to drive the Snappy.  Here's what I recommend.  Prices given are based on what I found on Amazon with a cursory search. All parts found had free shipping options.
+You'll need controller electronics to drive the Snappy.  Here's what I recommend.  Prices given are based on what I found on Amazon with a cursory search. All parts found had free shipping options. All costs are in US Dollars.
 
 Qty | Description                                     | Total Cost
 --: | ----------------------------------------------- | ---------:
@@ -35,8 +35,8 @@ Qty   | Description                                    | Total Cost
 
 ## Total Cost
 Not counting shipping costs, time, and labor.
-- Approx. $290 without Heated Bed.
-- Approx. $305 with Heated Bed.
+- ~$294 without Heated Bed.
+- ~$310 with Heated Bed.
 
 ## Printed Parts
 You will need to print out the following parts:
