@@ -45,8 +45,8 @@ Qty | Name                                                                      
 --: | ------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------
   1 | Slop Calibrator ([download](https://github.com/revarbat/snappy-reprap/blob/master/STLs/slop_calibrator_parts.stl))              | ![](slop_calibrator_parts.png)
   2 | Rail Motor Segment ([download](https://github.com/revarbat/snappy-reprap/blob/master/STLs/rail_motor_segment_parts.stl))        | ![](rail_motor_segment_parts.png)
-  1 | Motor Mount Plates ([download](https://github.com/revarbat/snappy-reprap/blob/master/STLs/motor_mount_plate_parts.stl))         | ![](motor_mount_plate_parts.png)
   1 | Drive Gears ([download](https://github.com/revarbat/snappy-reprap/blob/master/STLs/drive_gear_parts.stl))                       | ![](drive_gear_parts.png)
+  1 | Motor Mount Plates ([download](https://github.com/revarbat/snappy-reprap/blob/master/STLs/motor_mount_plate_parts.stl))         | ![](motor_mount_plate_parts.png)
  10 | Rail Segment ([download](https://github.com/revarbat/snappy-reprap/blob/master/STLs/rail_segment_parts.stl))                    | ![](rail_segment_parts.png)
   8 | Slider Sled ([download](https://github.com/revarbat/snappy-reprap/blob/master/STLs/sled_parts.stl))                             | ![](sled_parts.png)
   2 | X-Y Joiner ([download](https://github.com/revarbat/snappy-reprap/blob/master/STLs/xy_joiner_parts.stl))                         | ![](xy_joiner_parts.png)
