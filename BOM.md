@@ -31,7 +31,7 @@ Qty   | Description                                    | Total Cost
     1 | Extruder Drive Gear                            |       ~$ 4
     1 | 686 bearing.                                   |       ~$ 1
     1 | Borosilicate glass build platform. (213x200mm) |       ~$30
-    4 | Mini binder clips.                             |
+    4 | Mini binder clips.                             |       ~$ 3
 
 ## Total Cost
 Not counting shipping costs, time, and labor.
