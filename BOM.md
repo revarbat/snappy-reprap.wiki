@@ -14,7 +14,7 @@ You'll need controller electronics to drive the Snappy.  Here's what I recommend
 
 Qty | Description                                     | Total Cost
 --: | ----------------------------------------------- | ---------:
-  1 | Power Supply, 150W. (300W w/ Heated Bed)        |       ~$20
+  1 | Power Supply, 120W. (300W w/ Heated Bed)        |       ~$20
   1 | Controller electronics. (RAMPS1.4+2560+Pololus) |       ~$45
   3 | Mechanical End-stops and wiring.                |       ~$ 5
   5 | NEMA17 Stepper Motors, 40mm length, 1m cable    |       ~$65
