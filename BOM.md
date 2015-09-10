@@ -69,6 +69,6 @@ Qty | Name                                                                      
 And one of the following motherboard mounts, depending on which electronics you use:
 
 Qty | Name                                                                                                                            | Image
---: | ------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------
-  1 | RAMPS MotherBoard Mount (opt) ([download](https://github.com/revarbat/snappy-reprap/blob/master/STLs/ramps_mount_parts.stl))    | ![](ramps_mount_parts.png)
-  1 | RAMBo MotherBoard Mount (opt) ([download](https://github.com/revarbat/snappy-reprap/blob/master/STLs/rambo_mount_parts.stl))    | ![](rambo_mount_parts.png)
+--: | -------------------------------------------------------------------------------------------------------------------------- | ------------------------------------
+  1 | RAMPS MotherBoard Mount ([download](https://github.com/revarbat/snappy-reprap/blob/master/STLs/ramps_mount_parts.stl))    | ![](ramps_mount_parts.png)
+  1 | RAMBo MotherBoard Mount ([download](https://github.com/revarbat/snappy-reprap/blob/master/STLs/rambo_mount_parts.stl))    | ![](rambo_mount_parts.png)
