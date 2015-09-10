@@ -29,7 +29,7 @@ Qty   | Description                        | Total Cost
 ----: | ---------------------------------- | ---------:
 2.4Kg | Plastic Filament.  (@ $35/Kg)      |       ~$85
     1 | Extruder Drive Gear                |       ~$ 4
-    1 | 626 bearing.                       |       ~$ 1
+    1 | 686 bearing.                       |       ~$ 1
     1 | Borosilicate glass build platform. |       ~$30
     4 | Mini binder clips.                 |
 
