@@ -10,7 +10,7 @@ Qty | Description
   1 | Optional cyanoacrylate glue. (super-glue)
 
 ## Electronics
-You'll need controller electronics to drive the Snappy.  Here's what I recommend.  Prices given are based on what I found on Amazon with a cursory search.
+You'll need controller electronics to drive the Snappy.  Here's what I recommend.  Prices given are based on what I found on Amazon with a cursory search. All parts found had free shipping options.
 
 Qty | Description                                     | Total Cost
 --: | ----------------------------------------------- | ---------:
