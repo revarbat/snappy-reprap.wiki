@@ -7,6 +7,7 @@ Qty | Description
   1 | Multimeter for checking wiring.
   1 | Small rubber mallet to help convince some parts to join.
   1 | Mineral oil for lubrication.
+  1 | Fine grit sandpaper to clean up the rails.
   1 | Optional cyanoacrylate glue. (super-glue)
 
 ## Electronics
@@ -20,6 +21,7 @@ Qty | Description                                     | Total Cost
   5 | NEMA17 Stepper Motors, 40mm length, 1m cable    |       ~$65
   1 | J-Head Extruder hot end w/heater, thermistor.   |       ~$32
   2 | 40mm 12v 2-pin cooling fan.                     |       ~$ 4
+ 1m | Wire, dual conductor, 22 gauge, stranded        |       ~$ 1 
   1 | Heated Build Platform. (optional)               |       ~$ 9
 
 ## Hardware
