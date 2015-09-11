@@ -5,6 +5,7 @@ You will need the following tools to assemble this printer.
 Qty | Description
 --: | ---------------------------------------------------------
   1 | Multimeter for checking wiring.
+  1 | Soldering iron.
   1 | Small rubber mallet to help convince some parts to join.
   1 | Mineral oil for lubrication.
   1 | Fine grit sandpaper to clean up the rails.
