@@ -33,13 +33,13 @@ Qty   | Description                                    | Total Cost
 2.4Kg | Plastic Filament.  (@ $35/Kg)                  |       ~$85
     1 | Extruder Drive Gear                            |       ~$ 4
     1 | 686 bearing.                                   |       ~$ 1
-    1 | Borosilicate glass build platform. (213x200mm) |       ~$30
+    1 | Borosilicate glass build platform. (213x200mm) |       ~$22
     4 | Mini binder clips.                             |       ~$ 3
 
 ## Total Cost
 Not counting shipping costs, time, and labor.
-- ~$295 without Heated Bed.
-- ~$310 with Heated Bed.
+- ~$288 without Heated Bed.
+- ~$305 with Heated Bed.
 
 ## Printed Parts
 You will need to print out the following parts:
