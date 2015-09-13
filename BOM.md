@@ -38,7 +38,7 @@ Qty   | Description                                    | Total Cost
 
 ## Total Cost
 Not counting shipping costs, time, and labor.
-- ~$288 without Heated Bed.
+- ~$287 without Heated Bed.
 - ~$305 with Heated Bed.
 
 ## Printed Parts
