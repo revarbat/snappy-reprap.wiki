@@ -83,3 +83,5 @@ Qty | Name         | Image                                | Typical Print Time
 --: | ------------ | ------------------------------------ | ------------------:
   1 | RAMPS MotherBoard Mount ([download](https://github.com/revarbat/snappy-reprap/blob/master/STLs/ramps_mount_parts.stl)) | ![](ramps_mount_parts.png) | 3:47
   1 | RAMBo MotherBoard Mount ([download](https://github.com/revarbat/snappy-reprap/blob/master/STLs/rambo_mount_parts.stl)) | ![](rambo_mount_parts.png) | 3:39
+
+So, overall, about 160+ hours of printing.
