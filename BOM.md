@@ -42,11 +42,15 @@ Not counting shipping costs, time, and labor.
 - ~$305 with Heated Bed.
 
 ## Printed Parts
+All parts should be printable inside a 150mm x 150mm x 110mm build volume.
+The sled end-cap part, which is longer than 150mm, can be printed diagonally. 
+
 Recommended slicer settings:
 - 3 perimeters layers
 - 3 top and bottom layers
 - 0.3 or smaller layer height
 - 20% or better infill
+- grid/rectangular infill
 - No support necessary
 - No Raft or brim necessary
 
