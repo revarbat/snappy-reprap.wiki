@@ -22,6 +22,16 @@ Links of Interest
 Updates
 -------
 
+**2015-09-22**
+
+Tweaking the rails and sliders has resulted in good improvements to motion smootheness.  Win!
+
+The direct-drive Z axis, however, has not worked out.  I've tried a number of variations on it, to no success.  I've not been able to get this working, so I regretfully am reverting back to using lifter rods.  So much fail!
+
+On the plus side, going back to the lifter rods makes it work again, and we're still under $300.
+
+--
+
 **2015-08-24**
 
 Currently undergoing tweaks to improve accuracy and print quality.  Lots of iterative improvements.
