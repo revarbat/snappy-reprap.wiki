@@ -22,6 +22,19 @@ Links of Interest
 Updates
 -------
 
+**2015-09-30**
+
+Here's video of the Snappy 1.1c in action!
+
+[![Snappy-RepRap Printing Printer Parts](http://img.youtube.com/vi/eZqUnIHtgsk/0.jpg)](http://youtu.be/eZqUnIHtgsk)
+
+And photos of the some parts printed on it:
+
+![Snappy Printed Parts 1](https://raw.githubusercontent.com/wiki/revarbat/snappy-reprap/photos/SnappyPrintedParts1.jpg)
+![Snappy Printed Parts 2](https://raw.githubusercontent.com/wiki/revarbat/snappy-reprap/photos/SnappyPrintedParts1.jpg)
+
+--
+
 **2015-09-22**
 
 Tweaking the rails and sliders has resulted in good improvements to motion smootheness.  Win!
