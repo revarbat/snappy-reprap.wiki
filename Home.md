@@ -31,7 +31,7 @@ Here's video of the Snappy 1.1c in action!
 And photos of the some parts printed on it:
 
 ![Snappy Printed Parts 1](https://raw.githubusercontent.com/wiki/revarbat/snappy-reprap/photos/SnappyPrintedParts1.jpg)
-![Snappy Printed Parts 2](https://raw.githubusercontent.com/wiki/revarbat/snappy-reprap/photos/SnappyPrintedParts1.jpg)
+![Snappy Printed Parts 2](https://raw.githubusercontent.com/wiki/revarbat/snappy-reprap/photos/SnappyPrintedParts2.jpg)
 
 --
 
