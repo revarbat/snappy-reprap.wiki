@@ -1,6 +1,356 @@
+# Snappy RepRap Assembly Instructions
 
-Assembly Instructions
----------------------
-_**TBW**_
+##XY Motor Assembly
 
+Press-fit a drive gear onto the shaft of a stepper motor, making sure to align the flat of the shaft with the flat of the shaft hole. Repeat this with the other drive gear and another stepper.
+
+Before | After
+------ | -----
+![xy_motor_assembly Step 1 Before](https://raw.githubusercontent.com/revarbat/snappy-reprap/master/docs/assembly/xy_motor_assembly_before.png) | ![xy_motor_assembly Step 1 After](https://raw.githubusercontent.com/revarbat/snappy-reprap/master/docs/assembly/xy_motor_assembly_after.png)
+
+##Motor Mount Assembly
+
+Attach a limit micro-switch (with wiring) to one of the side clips, with the lever end towards the center. Do this again for a second switch and mount plate.
+
+Before | After
+------ | -----
+![motor_mount_assembly Step 1 Before](https://raw.githubusercontent.com/revarbat/snappy-reprap/master/docs/assembly/motor_mount_assembly_before.png) | ![motor_mount_assembly Step 1 After](https://raw.githubusercontent.com/revarbat/snappy-reprap/master/docs/assembly/motor_mount_assembly_after.png)
+
+##XY Motor Segment Assembly
+
+Seat the stepper motor with drive gear in the X/Y motor rail segment. Clamp it into place with a motor mount plate with micro-switch. Repeat this to make a second XY motor segment assembly.
+
+Before | After
+------ | -----
+![xy_motor_segment_assembly Step 1 Before](https://raw.githubusercontent.com/revarbat/snappy-reprap/master/docs/assembly/xy_motor_segment_assembly_before.png) | ![xy_motor_segment_assembly Step 1 After](https://raw.githubusercontent.com/revarbat/snappy-reprap/master/docs/assembly/xy_motor_segment_assembly_after.png)
+
+##Y Axis Assembly
+
+### Step 1
+
+Join a rail segment to each end of another motor rail assembly. Route wiring out the side wiring access hole on the motor rail segment.
+
+Before | After
+------ | -----
+![y_axis_assembly_1 Step 1 Before](https://raw.githubusercontent.com/revarbat/snappy-reprap/master/docs/assembly/y_axis_assembly_1_before.png) | ![y_axis_assembly_1 Step 1 After](https://raw.githubusercontent.com/revarbat/snappy-reprap/master/docs/assembly/y_axis_assembly_1_after.png)
+
+### Step 2
+
+Join opposing platform supports to either side of the sled endcap. Point the tabs toward the side with the joiners.
+
+Before | After
+------ | -----
+![y_axis_assembly_2 Step 2 Before](https://raw.githubusercontent.com/revarbat/snappy-reprap/master/docs/assembly/y_axis_assembly_2_before.png) | ![y_axis_assembly_2 Step 2 After](https://raw.githubusercontent.com/revarbat/snappy-reprap/master/docs/assembly/y_axis_assembly_2_after.png)
+
+### Step 3
+
+Join two XY sled parts together. Make sure the bottom racks line up.
+
+Before | After
+------ | -----
+![y_axis_assembly_3 Step 3 Before](https://raw.githubusercontent.com/revarbat/snappy-reprap/master/docs/assembly/y_axis_assembly_3_before.png) | ![y_axis_assembly_3 Step 3 After](https://raw.githubusercontent.com/revarbat/snappy-reprap/master/docs/assembly/y_axis_assembly_3_after.png)
+
+### Step 4
+
+Join a Y sled endcap assembly to one end of the Y sled central assembly.
+
+Before | After
+------ | -----
+![y_axis_assembly_4 Step 4 Before](https://raw.githubusercontent.com/revarbat/snappy-reprap/master/docs/assembly/y_axis_assembly_4_before.png) | ![y_axis_assembly_4 Step 4 After](https://raw.githubusercontent.com/revarbat/snappy-reprap/master/docs/assembly/y_axis_assembly_4_after.png)
+
+### Step 5
+
+Slide the Y sled partial assembly onto the Y axis rails assembly, so that it is centered.
+
+Before | After
+------ | -----
+![y_axis_assembly_5 Step 5 Before](https://raw.githubusercontent.com/revarbat/snappy-reprap/master/docs/assembly/y_axis_assembly_5_before.png) | ![y_axis_assembly_5 Step 5 After](https://raw.githubusercontent.com/revarbat/snappy-reprap/master/docs/assembly/y_axis_assembly_5_after.png)
+
+### Step 6
+
+Join the other Y sled endcap assembly to the end of the Y sled partial assembly.
+
+Before | After
+------ | -----
+![y_axis_assembly_6 Step 6 Before](https://raw.githubusercontent.com/revarbat/snappy-reprap/master/docs/assembly/y_axis_assembly_6_before.png) | ![y_axis_assembly_6 Step 6 After](https://raw.githubusercontent.com/revarbat/snappy-reprap/master/docs/assembly/y_axis_assembly_6_after.png)
+
+### Step 7
+
+Join a rail endcap to each end of the Y axis with completed sled assembly.
+
+Before | After
+------ | -----
+![y_axis_assembly_7 Step 7 Before](https://raw.githubusercontent.com/revarbat/snappy-reprap/master/docs/assembly/y_axis_assembly_7_before.png) | ![y_axis_assembly_7 Step 7 After](https://raw.githubusercontent.com/revarbat/snappy-reprap/master/docs/assembly/y_axis_assembly_7_after.png)
+
+##X Axis Assembly
+
+### Step 1
+
+Join a rail segment to each end of a motor rail assembly, to make the X axis slider. Route the wiring to one end of the slider assembly.
+
+Before | After
+------ | -----
+![x_axis_assembly_1 Step 1 Before](https://raw.githubusercontent.com/revarbat/snappy-reprap/master/docs/assembly/x_axis_assembly_1_before.png) | ![x_axis_assembly_1 Step 1 After](https://raw.githubusercontent.com/revarbat/snappy-reprap/master/docs/assembly/x_axis_assembly_1_after.png)
+
+### Step 2
+
+Join two XY sled parts together. Make sure the bottom racks line up.
+
+Before | After
+------ | -----
+![x_axis_assembly_2 Step 2 Before](https://raw.githubusercontent.com/revarbat/snappy-reprap/master/docs/assembly/x_axis_assembly_2_before.png) | ![x_axis_assembly_2 Step 2 After](https://raw.githubusercontent.com/revarbat/snappy-reprap/master/docs/assembly/x_axis_assembly_2_after.png)
+
+### Step 3
+
+Join an X sled endcap assembly to one end of the X sled central assembly.
+
+Before | After
+------ | -----
+![x_axis_assembly_3 Step 3 Before](https://raw.githubusercontent.com/revarbat/snappy-reprap/master/docs/assembly/x_axis_assembly_3_before.png) | ![x_axis_assembly_3 Step 3 After](https://raw.githubusercontent.com/revarbat/snappy-reprap/master/docs/assembly/x_axis_assembly_3_after.png)
+
+### Step 4
+
+Slide the X sled partial assembly onto the X axis rails assembly, so that it is centered.
+
+Before | After
+------ | -----
+![x_axis_assembly_4 Step 4 Before](https://raw.githubusercontent.com/revarbat/snappy-reprap/master/docs/assembly/x_axis_assembly_4_before.png) | ![x_axis_assembly_4 Step 4 After](https://raw.githubusercontent.com/revarbat/snappy-reprap/master/docs/assembly/x_axis_assembly_4_after.png)
+
+### Step 5
+
+Connect the Y axis assembly to the XY joiner on the X axis partial assembly.
+
+Before | After
+------ | -----
+![x_axis_assembly_5 Step 5 Before](https://raw.githubusercontent.com/revarbat/snappy-reprap/master/docs/assembly/x_axis_assembly_5_before.png) | ![x_axis_assembly_5 Step 5 After](https://raw.githubusercontent.com/revarbat/snappy-reprap/master/docs/assembly/x_axis_assembly_5_after.png)
+
+### Step 6
+
+Join the other X sled endcap assembly to the end of the X sled assembly, fixing the Y sled assembly in place.
+
+Before | After
+------ | -----
+![x_axis_assembly_6 Step 6 Before](https://raw.githubusercontent.com/revarbat/snappy-reprap/master/docs/assembly/x_axis_assembly_6_before.png) | ![x_axis_assembly_6 Step 6 After](https://raw.githubusercontent.com/revarbat/snappy-reprap/master/docs/assembly/x_axis_assembly_6_after.png)
+
+##Z Tower Assembly
+
+### Step 1
+
+Seat the stepper motor in the Z motor rail segment. Clamp it into place with a motor mount plate without micro-switch. Repeat this to make a second Z motor segment assembly.
+
+Before | After
+------ | -----
+![z_tower_assembly_1 Step 1 Before](https://raw.githubusercontent.com/revarbat/snappy-reprap/master/docs/assembly/z_tower_assembly_1_before.png) | ![z_tower_assembly_1 Step 1 After](https://raw.githubusercontent.com/revarbat/snappy-reprap/master/docs/assembly/z_tower_assembly_1_after.png)
+
+### Step 2
+
+Screw the lock nut onto the threaded rod.
+
+Before | After
+------ | -----
+![z_tower_assembly_2 Step 2 Before](https://raw.githubusercontent.com/revarbat/snappy-reprap/master/docs/assembly/z_tower_assembly_2_before.png) | ![z_tower_assembly_2 Step 2 After](https://raw.githubusercontent.com/revarbat/snappy-reprap/master/docs/assembly/z_tower_assembly_2_after.png)
+
+### Step 3
+
+Screw the rod into the coupler fully, then tighten the lock nut up against the coupler.
+
+Before | After
+------ | -----
+![z_tower_assembly_3 Step 3 Before](https://raw.githubusercontent.com/revarbat/snappy-reprap/master/docs/assembly/z_tower_assembly_3_before.png) | ![z_tower_assembly_3 Step 3 After](https://raw.githubusercontent.com/revarbat/snappy-reprap/master/docs/assembly/z_tower_assembly_3_after.png)
+
+### Step 4
+
+Press-fit the lifter rod assembly to the mounted motor shaft. Make sure the flatted side of the shaft is aligned with the flat of the shaft hole. Repeat this with the other Z motor segment assembly.
+
+Before | After
+------ | -----
+![z_tower_assembly_4 Step 4 Before](https://raw.githubusercontent.com/revarbat/snappy-reprap/master/docs/assembly/z_tower_assembly_4_before.png) | ![z_tower_assembly_4 Step 4 After](https://raw.githubusercontent.com/revarbat/snappy-reprap/master/docs/assembly/z_tower_assembly_4_after.png)
+
+### Step 5
+
+Attach two rail segments to the top of the motor Z lifter assembly. Repeat this with the other motor Z lifter assembly.
+
+Before | After
+------ | -----
+![z_tower_assembly_5 Step 5 Before](https://raw.githubusercontent.com/revarbat/snappy-reprap/master/docs/assembly/z_tower_assembly_5_before.png) | ![z_tower_assembly_5 Step 5 After](https://raw.githubusercontent.com/revarbat/snappy-reprap/master/docs/assembly/z_tower_assembly_5_after.png)
+
+### Step 6
+
+Attach support legs to each side of the yz_joiner part.
+
+Before | After
+------ | -----
+![z_tower_assembly_6 Step 6 Before](https://raw.githubusercontent.com/revarbat/snappy-reprap/master/docs/assembly/z_tower_assembly_6_before.png) | ![z_tower_assembly_6 Step 6 After](https://raw.githubusercontent.com/revarbat/snappy-reprap/master/docs/assembly/z_tower_assembly_6_after.png)
+
+### Step 7
+
+Attach the Z rail assembly to the top of the YZ joiner assembly.
+
+Before | After
+------ | -----
+![z_tower_assembly_7 Step 7 Before](https://raw.githubusercontent.com/revarbat/snappy-reprap/master/docs/assembly/z_tower_assembly_7_before.png) | ![z_tower_assembly_7 Step 7 After](https://raw.githubusercontent.com/revarbat/snappy-reprap/master/docs/assembly/z_tower_assembly_7_after.png)
+
+##Extruder Bridge Assembly
+
+### Step 1
+
+Insert the 686 bearing into the extruder idler arm.
+
+Before | After
+------ | -----
+![extruder_bridge_assembly_1 Step 1 Before](https://raw.githubusercontent.com/revarbat/snappy-reprap/master/docs/assembly/extruder_bridge_assembly_1_before.png) | ![extruder_bridge_assembly_1 Step 1 After](https://raw.githubusercontent.com/revarbat/snappy-reprap/master/docs/assembly/extruder_bridge_assembly_1_after.png)
+
+### Step 2
+
+Insert the idler axle through the 686 bearing, and lock it into the extruder idler arm with the axle cap.
+
+Before | After
+------ | -----
+![extruder_bridge_assembly_2 Step 2 Before](https://raw.githubusercontent.com/revarbat/snappy-reprap/master/docs/assembly/extruder_bridge_assembly_2_before.png) | ![extruder_bridge_assembly_2 Step 2 After](https://raw.githubusercontent.com/revarbat/snappy-reprap/master/docs/assembly/extruder_bridge_assembly_2_after.png)
+
+### Step 3
+
+Attach the extruder drive gear onto the stepper motor shaft.
+
+Before | After
+------ | -----
+![extruder_bridge_assembly_3 Step 3 Before](https://raw.githubusercontent.com/revarbat/snappy-reprap/master/docs/assembly/extruder_bridge_assembly_3_before.png) | ![extruder_bridge_assembly_3 Step 3 After](https://raw.githubusercontent.com/revarbat/snappy-reprap/master/docs/assembly/extruder_bridge_assembly_3_after.png)
+
+### Step 4
+
+Slide the JHead extruder hot end into the slot in the bottom of the JHead platform.
+
+Before | After
+------ | -----
+![extruder_bridge_assembly_4 Step 4 Before](https://raw.githubusercontent.com/revarbat/snappy-reprap/master/docs/assembly/extruder_bridge_assembly_4_before.png) | ![extruder_bridge_assembly_4 Step 4 After](https://raw.githubusercontent.com/revarbat/snappy-reprap/master/docs/assembly/extruder_bridge_assembly_4_after.png)
+
+### Step 5
+
+Clip the extruder motor with drive gear to the jhead platform using the extruder motor clip.
+
+Before | After
+------ | -----
+![extruder_bridge_assembly_5 Step 5 Before](https://raw.githubusercontent.com/revarbat/snappy-reprap/master/docs/assembly/extruder_bridge_assembly_5_before.png) | ![extruder_bridge_assembly_5 Step 5 After](https://raw.githubusercontent.com/revarbat/snappy-reprap/master/docs/assembly/extruder_bridge_assembly_5_after.png)
+
+### Step 6
+
+Insert the idler arm into the idler hinge hole on the JHead platform.
+
+Before | After
+------ | -----
+![extruder_bridge_assembly_6 Step 6 Before](https://raw.githubusercontent.com/revarbat/snappy-reprap/master/docs/assembly/extruder_bridge_assembly_6_before.png) | ![extruder_bridge_assembly_6 Step 6 After](https://raw.githubusercontent.com/revarbat/snappy-reprap/master/docs/assembly/extruder_bridge_assembly_6_after.png)
+
+### Step 7
+
+Insert the idler latch arm into the latch hinge hole on the JHead platform.
+
+Before | After
+------ | -----
+![extruder_bridge_assembly_7 Step 7 Before](https://raw.githubusercontent.com/revarbat/snappy-reprap/master/docs/assembly/extruder_bridge_assembly_7_before.png) | ![extruder_bridge_assembly_7 Step 7 After](https://raw.githubusercontent.com/revarbat/snappy-reprap/master/docs/assembly/extruder_bridge_assembly_7_after.png)
+
+### Step 8
+
+Insert the extruder fan shroud into the JHead platform, latching the JHead hot end, and idler and latch arms into place.
+
+Before | After
+------ | -----
+![extruder_bridge_assembly_8 Step 8 Before](https://raw.githubusercontent.com/revarbat/snappy-reprap/master/docs/assembly/extruder_bridge_assembly_8_before.png) | ![extruder_bridge_assembly_8 Step 8 After](https://raw.githubusercontent.com/revarbat/snappy-reprap/master/docs/assembly/extruder_bridge_assembly_8_after.png)
+
+### Step 9
+
+Clip a cooling fan to the top of the extruder fan shroud using the extruder fan clip part.
+
+Before | After
+------ | -----
+![extruder_bridge_assembly_9 Step 9 Before](https://raw.githubusercontent.com/revarbat/snappy-reprap/master/docs/assembly/extruder_bridge_assembly_9_before.png) | ![extruder_bridge_assembly_9 Step 9 After](https://raw.githubusercontent.com/revarbat/snappy-reprap/master/docs/assembly/extruder_bridge_assembly_9_after.png)
+
+### Step 10
+
+Attach a cooling fan to the cooling fan shroud.
+
+Before | After
+------ | -----
+![extruder_bridge_assembly_10 Step 10 Before](https://raw.githubusercontent.com/revarbat/snappy-reprap/master/docs/assembly/extruder_bridge_assembly_10_before.png) | ![extruder_bridge_assembly_10 Step 10 After](https://raw.githubusercontent.com/revarbat/snappy-reprap/master/docs/assembly/extruder_bridge_assembly_10_after.png)
+
+### Step 11
+
+Attach the cooling fan shroud assembly to the bottom of the extruder fan shroud.
+
+Before | After
+------ | -----
+![extruder_bridge_assembly_11 Step 11 Before](https://raw.githubusercontent.com/revarbat/snappy-reprap/master/docs/assembly/extruder_bridge_assembly_11_before.png) | ![extruder_bridge_assembly_11 Step 11 After](https://raw.githubusercontent.com/revarbat/snappy-reprap/master/docs/assembly/extruder_bridge_assembly_11_after.png)
+
+### Step 12
+
+Attach rail segments to either end of the extruder platform assembly.
+
+Before | After
+------ | -----
+![extruder_bridge_assembly_12 Step 12 Before](https://raw.githubusercontent.com/revarbat/snappy-reprap/master/docs/assembly/extruder_bridge_assembly_12_before.png) | ![extruder_bridge_assembly_12 Step 12 After](https://raw.githubusercontent.com/revarbat/snappy-reprap/master/docs/assembly/extruder_bridge_assembly_12_after.png)
+
+### Step 13
+
+Attach rail segments to either end of the extruder platform assembly.
+
+Before | After
+------ | -----
+![extruder_bridge_assembly_13 Step 13 Before](https://raw.githubusercontent.com/revarbat/snappy-reprap/master/docs/assembly/extruder_bridge_assembly_13_before.png) | ![extruder_bridge_assembly_13 Step 13 After](https://raw.githubusercontent.com/revarbat/snappy-reprap/master/docs/assembly/extruder_bridge_assembly_13_after.png)
+
+##Final Assembly
+
+### Step 1
+
+Attach the two Z tower assemblies to either end of the XY axes assembly.
+
+Before | After
+------ | -----
+![final_assembly_1 Step 1 Before](https://raw.githubusercontent.com/revarbat/snappy-reprap/master/docs/assembly/final_assembly_1_before.png) | ![final_assembly_1 Step 1 After](https://raw.githubusercontent.com/revarbat/snappy-reprap/master/docs/assembly/final_assembly_1_after.png)
+
+### Step 2
+
+Lower the extruder bridge down into the Z tower grooves, screwing the lifter rods into the Z sleds evenly.
+
+Before | After
+------ | -----
+![final_assembly_2 Step 2 Before](https://raw.githubusercontent.com/revarbat/snappy-reprap/master/docs/assembly/final_assembly_2_before.png) | ![final_assembly_2 Step 2 After](https://raw.githubusercontent.com/revarbat/snappy-reprap/master/docs/assembly/final_assembly_2_after.png)
+
+### Step 3
+
+Attach the Z tower endcap.
+
+Before | After
+------ | -----
+![final_assembly_3 Step 3 Before](https://raw.githubusercontent.com/revarbat/snappy-reprap/master/docs/assembly/final_assembly_3_before.png) | ![final_assembly_3 Step 3 After](https://raw.githubusercontent.com/revarbat/snappy-reprap/master/docs/assembly/final_assembly_3_after.png)
+
+### Step 4
+
+Attach the spool holder to the top of the other Z tower.
+
+Before | After
+------ | -----
+![final_assembly_4 Step 4 Before](https://raw.githubusercontent.com/revarbat/snappy-reprap/master/docs/assembly/final_assembly_4_before.png) | ![final_assembly_4 Step 4 After](https://raw.githubusercontent.com/revarbat/snappy-reprap/master/docs/assembly/final_assembly_4_after.png)
+
+### Step 5
+
+Attach the RAMPS motherboard mount to the end of the printer base.
+
+Before | After
+------ | -----
+![final_assembly_5 Step 5 Before](https://raw.githubusercontent.com/revarbat/snappy-reprap/master/docs/assembly/final_assembly_5_before.png) | ![final_assembly_5 Step 5 After](https://raw.githubusercontent.com/revarbat/snappy-reprap/master/docs/assembly/final_assembly_5_after.png)
+
+### Step 6
+
+Clip the glass build platform to the build platform supports using four binder clips.
+
+Before | After
+------ | -----
+![final_assembly_6 Step 6 Before](https://raw.githubusercontent.com/revarbat/snappy-reprap/master/docs/assembly/final_assembly_6_before.png) | ![final_assembly_6 Step 6 After](https://raw.githubusercontent.com/revarbat/snappy-reprap/master/docs/assembly/final_assembly_6_after.png)
+
+### Step 7
+
+Cradle the spool axle in the spool holder top.
+
+Before | After
+------ | -----
+![final_assembly_7 Step 7 Before](https://raw.githubusercontent.com/revarbat/snappy-reprap/master/docs/assembly/final_assembly_7_before.png) | ![final_assembly_7 Step 7 After](https://raw.githubusercontent.com/revarbat/snappy-reprap/master/docs/assembly/final_assembly_7_after.png)
 
