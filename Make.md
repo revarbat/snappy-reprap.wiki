@@ -7,7 +7,7 @@ OS X:
 -----
 Under OS X, you'll need to make sure you have the Xcode command-line tools installed first.  You can get them by installing Xcode from the App Store.
 
-You shouldn't need to change the Makefile.  It should set $OPENSCAD as:
+You shouldn't need to change the Makefile.  It should already have $OPENSCAD defined as:
 ```
 OPENSCAD=/Applications/OpenSCAD.app/Contents/MacOS/OpenSCAD
 ```
@@ -16,18 +16,21 @@ To generate the STL model files, open a terminal to the snappy-reprap directory 
 ```
 make
 ```
-
+The resulting STL files will be in the ```STLs``` directory.
 
 Linux:
 ------
-Under Linux, you will need to edit the Makefile, and change $OPENSCAD to:
+Under Linux, you will need to make sure you have at least OpenSCAD version 2015.03.  You can find instructions for getting the latest Ubuntu packages at [https://launchpad.net/~openscad/+archive/ubuntu/releases](https://launchpad.net/~openscad/+archive/ubuntu/releases)
+
+You will need to edit the Makefile, and change $OPENSCAD to:
 ```
 OPENSCAD=openscad
 ```
-To generate the STL model files, open a terminal to the snappy-reprap directory and type:
+To generate the STL model files, open a shell to the snappy-reprap directory and type:
 ```
 make
 ```
+The resulting STL files will be in the ```STLs``` directory.
 
 
 Windows:
@@ -38,4 +41,8 @@ You _might_ be able to run the makefile under CygWin, if you set $OPENSCAD to so
 ```
 OPENSCAD="/Program Files/OpenSCAD/openscad.exe"
 ```
-
+To generate the STL model files, open a Cygwin shell to the snappy-reprap directory and type:
+```
+make
+```
+The resulting STL files will be in the ```STLs``` directory.
