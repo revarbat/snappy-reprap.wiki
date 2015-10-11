@@ -66,7 +66,7 @@ Qty | Name                      | Image
  10 | Rail Segment ([download](https://github.com/revarbat/snappy-reprap/blob/master/STLs/rail_segment_parts.stl)) | ![](rail_segment_parts.png)
   4 | X-Y Slider Sled ([download](https://github.com/revarbat/snappy-reprap/blob/master/STLs/xy_sled_parts.stl)) | ![](xy_sled_parts.png)
   2 | X-Y Joiner ([download](https://github.com/revarbat/snappy-reprap/blob/master/STLs/xy_joiner_parts.stl)) | ![](xy_joiner_parts.png)
-  4 | Sled Endcap ([download](https://github.com/revarbat/snappy-reprap/blob/master/STLs/sled_endcap_parts.stl)) | ![](sled_endcap_parts.png)
+  2 | Sled Endcap ([download](https://github.com/revarbat/snappy-reprap/blob/master/STLs/sled_endcap_parts.stl)) | ![](sled_endcap_parts.png)
   1 | Platform Supports ([download](https://github.com/revarbat/snappy-reprap/blob/master/STLs/platform_support_parts.stl)) | ![](platform_support_parts.png)
   3 | Rail Endcap ([download](https://github.com/revarbat/snappy-reprap/blob/master/STLs/rail_endcap_parts.stl)) | ![](rail_endcap_parts.png)
   2 | Y-Z Bottom Joiner ([download](https://github.com/revarbat/snappy-reprap/blob/master/STLs/yz_joiner_parts.stl)) | ![](yz_joiner_parts.png)
