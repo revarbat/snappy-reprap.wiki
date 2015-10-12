@@ -18,7 +18,7 @@ Before | After
 
 ##XY Motor Segment Assembly
 
-Seat the stepper motor with drive gear in the X/Y motor rail segment. Clamp it into place with a motor mount plate with micro-switch. Repeat this to make a second XY motor segment assembly.
+Seat the stepper motor with drive gear in the X/Y motor rail segment. Clamp it into place with a motor mount plate with micro-switch. Repeat this to make a second XY motor segment assembly. On one, route the wiring out a side wiring access hole opposite the limit switch, and on the other, route it out one end.
 
 Before | After
 ------ | -----
@@ -28,7 +28,7 @@ Before | After
 
 ### Step 1
 
-Join a rail segment to each end of another motor rail assembly. Route wiring out the side wiring access hole on the motor rail segment.
+Join a rail segment to each end of another motor rail assembly.
 
 Before | After
 ------ | -----
@@ -118,7 +118,7 @@ Before | After
 
 ### Step 5
 
-Connect the Y axis assembly to the XY joiner on the X axis partial assembly.
+Connect the Y axis assembly to the XY joiner on the X axis partial assembly. Route the Y axis wiring through the front hole in the XY joiner.
 
 Before | After
 ------ | -----
@@ -136,7 +136,7 @@ Before | After
 
 ### Step 1
 
-Seat the stepper motor in the Z motor rail segment. Clamp it into place with a motor mount plate without micro-switch. Repeat this to make a second Z motor segment assembly.
+Seat the stepper motor in the Z motor rail segment. Clamp it into place with a motor mount plate without micro-switch.
 
 Before | After
 ------ | -----
@@ -160,7 +160,7 @@ Before | After
 
 ### Step 4
 
-Press-fit the lifter rod assembly to the mounted motor shaft. Make sure the flatted side of the shaft is aligned with the flat of the shaft hole. Repeat this with the other Z motor segment assembly.
+Press-fit the lifter rod assembly to the mounted motor shaft. Make sure the flatted side of the shaft is aligned with the flat of the shaft hole.
 
 Before | After
 ------ | -----
@@ -168,7 +168,7 @@ Before | After
 
 ### Step 5
 
-Attach two rail segments to the top of the motor Z lifter assembly. Repeat this with the other motor Z lifter assembly.
+Attach two rail segments to the top of the motor Z lifter assembly.
 
 Before | After
 ------ | -----
@@ -184,7 +184,7 @@ Before | After
 
 ### Step 7
 
-Attach the Z rail assembly to the top of the YZ joiner assembly.
+Attach the Z rail assembly to the top of the YZ joiner assembly. Repeat steps 1 through 7 to make a second Z tower.
 
 Before | After
 ------ | -----
