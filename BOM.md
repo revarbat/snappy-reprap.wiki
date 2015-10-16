@@ -16,26 +16,26 @@ You'll need controller electronics to drive the Snappy.  Here's what I recommend
 
 Qty | Description                                     | Total Cost | Where Found
 --: | ----------------------------------------------- | ---------: | -----------
-  1 | Power Supply, 120W. (300W w/ Heated Bed)        |       ~$20 | Amazon.com
-  1 | Controller electronics. (RAMPS1.4+2560+Pololus) |       ~$45 | Amazon.com
-  3 | Mechanical microswitch end-stops and wiring.    |       ~$ 5 | Amazon.com
-  5 | NEMA17 Stepper Motors, 40mm length, 1m cable    |       ~$65 | Amazon.com
-  1 | J-Head Extruder hot end w/heater, thermistor.   |       ~$32 | Amazon.com
-  2 | 40mm 12v 2-pin cooling fan.                     |       ~$ 4 | Amazon.com
- 1m | Wire, dual conductor, 22 gauge, stranded        |       ~$ 1 | Amazon.com
-  1 | Heated Build Platform. (optional)               |       ~$ 9 | Amazon.com
+  1 | Power Supply, 120W. (300W w/ Heated Bed)        |       ~$20 | [Amazon.com](http://amzn.com/B00PK0N14M)
+  1 | Controller electronics. (RAMPS1.4+2560+Pololus) |       ~$45 | [Amazon.com](http://amzn.com/B00XY4H6YW)
+  3 | Mechanical microswitch end-stops and wiring.    |       ~$ 5 | [Amazon.com](http://amzn.com/B00T60QK40)
+  5 | NEMA17 Stepper Motors, 40mm length, 1m cable    |       ~$65 | [Amazon.com](http://amzn.com/B00QEXSCE8)
+  1 | J-Head Extruder hot end w/heater, thermistor.   |       ~$32 | [Amazon.com](http://amzn.com/B00KQGOJ6O)
+  2 | 40mm 12v 2-pin cooling fan, 10mm thick.         |       ~$ 4 | [Amazon.com](http://amzn.com/B00GYUQP9K)
+ 1m | Wire, dual conductor, 22 gauge, stranded        |       ~$ 1 | [Amazon.com](http://amzn.com/B004WLCK6U)
+  1 | Heated Build Platform. (optional)               |       ~$ 9 | [Amazon.com](http://amzn.com/B00FR1CKVE)
 
 ## Hardware
 You'll need the following Hardware to build the cartesian frame:
 
 Qty   | Description                                    | Total Cost | Where Found
 ----: | ---------------------------------------------- | ---------: | -----------
-2.4Kg | Plastic Filament.  (@ $30/Kg)                  |       ~$72 | MatterHackers.com
-    2 | ACME threaded rod, 3/8"-8 x 12"                |       ~$18 | McMaster.com
-    1 | Extruder Drive Gear                            |       ~$ 4 | Amazon.com
-    1 | 686 bearing.                                   |       ~$ 1 | Amazon.com
-    1 | Borosilicate glass build platform. (213x200mm) |       ~$22 | Amazon.com
-    4 | Mini binder clips.                             |       ~$ 3 | Amazon.com
+2.4Kg | Plastic Filament.  (@ $30/Kg)                  |       ~$72 | [MatterHackers.com](http://www.matterhackers.com/store/3d-printer-filament/175mm-pla-filament-black-1-kg)
+    2 | ACME threaded rod, 3/8"-8 x 12"                |       ~$18 | [McMaster.com](http://www.mcmaster.com/#98935a706/)
+    1 | Extruder Drive Gear                            |       ~$ 4 | [Amazon.com](http://amzn.com/B00T3XLFXG)
+    1 | 686 bearing.                                   |       ~$ 1 | [Amazon.com](http://amzn.com/B002BBGWNA)
+    1 | Borosilicate glass build platform. (213x200mm) |       ~$22 | [Amazon.com](http://amzn.com/B00QQ5Q3BI)
+    4 | Mini binder clips.                             |       ~$ 3 | [Amazon.com](http://amzn.com/B00006IBK2)
 
 ## Total Cost
 Not counting shipping costs, time, and labor.
