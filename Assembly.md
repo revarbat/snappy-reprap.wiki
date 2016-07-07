@@ -216,11 +216,21 @@ Before | After
 
 ##Left Z Tower Assembly
 
+### Step 1
+
 Attach the Z rail assembly to the top of a YZ joiner assembly. Route the wires through the back of the YZ joiner.
 
 Before | After
 ------ | -----
-![left_z_tower_assembly Step 1 Before](https://raw.githubusercontent.com/revarbat/snappy-reprap/master/docs/assembly/left_z_tower_assembly_before.png) | ![left_z_tower_assembly Step 1 After](https://raw.githubusercontent.com/revarbat/snappy-reprap/master/docs/assembly/left_z_tower_assembly_after.png)
+![left_z_tower_assembly_1 Step 1 Before](https://raw.githubusercontent.com/revarbat/snappy-reprap/master/docs/assembly/left_z_tower_assembly_1_before.png) | ![left_z_tower_assembly_1 Step 1 After](https://raw.githubusercontent.com/revarbat/snappy-reprap/master/docs/assembly/left_z_tower_assembly_1_after.png)
+
+### Step 2
+
+Attach a cable chain joiner mount to the front-size of the left Z tower, above the top hole of the bottom rail segment.
+
+Before | After
+------ | -----
+![left_z_tower_assembly_2 Step 2 Before](https://raw.githubusercontent.com/revarbat/snappy-reprap/master/docs/assembly/left_z_tower_assembly_2_before.png) | ![left_z_tower_assembly_2 Step 2 After](https://raw.githubusercontent.com/revarbat/snappy-reprap/master/docs/assembly/left_z_tower_assembly_2_after.png)
 
 ##Right Z Tower Assembly
 
@@ -388,7 +398,7 @@ Before | After
 
 ### Step 6
 
-Attach the spool holder to the top of the other Z tower.
+Attach a cable chain (17 links) from the extruder bridge cable chain mount to the left Z tower cable chain mount.  Route the extruder bridge wiring up through the cable chain, back into the left Z tower through the wiring access hole below the cable chain mount, down the left Z tower, and back out the motor rail segment to where the controller board will be mounted.
 
 Before | After
 ------ | -----
@@ -396,7 +406,7 @@ Before | After
 
 ### Step 7
 
-Attach the RAMPS motherboard mount to the end of the printer base.
+Attach the spool holder to the top of the other Z tower.
 
 Before | After
 ------ | -----
@@ -404,7 +414,7 @@ Before | After
 
 ### Step 8
 
-Clip the glass build platform to the build platform supports using four binder clips.
+Attach the RAMPS motherboard mount to the end of the printer base.
 
 Before | After
 ------ | -----
@@ -412,9 +422,17 @@ Before | After
 
 ### Step 9
 
-Cradle the spool axle in the spool holder top.
+Clip the glass build platform to the build platform supports using four binder clips.
 
 Before | After
 ------ | -----
 ![final_assembly_9 Step 9 Before](https://raw.githubusercontent.com/revarbat/snappy-reprap/master/docs/assembly/final_assembly_9_before.png) | ![final_assembly_9 Step 9 After](https://raw.githubusercontent.com/revarbat/snappy-reprap/master/docs/assembly/final_assembly_9_after.png)
+
+### Step 10
+
+Cradle the spool axle in the spool holder top.
+
+Before | After
+------ | -----
+![final_assembly_10 Step 10 Before](https://raw.githubusercontent.com/revarbat/snappy-reprap/master/docs/assembly/final_assembly_10_before.png) | ![final_assembly_10 Step 10 After](https://raw.githubusercontent.com/revarbat/snappy-reprap/master/docs/assembly/final_assembly_10_after.png)
 
