@@ -28,14 +28,14 @@ Qty | Description                                     | Total Cost | Where Found
 ## Hardware
 You'll need the following Hardware to build the cartesian frame:
 
-Qty   | Description                                    | Total Cost | Where Found
-----: | ---------------------------------------------- | ---------: | -----------
-2.4Kg | Plastic Filament.  (@ $30/Kg)                  |       ~$72 | [MatterHackers.com](http://www.matterhackers.com/store/3d-printer-filament/175mm-pla-filament-black-1-kg)
-    2 | ACME threaded rod, 3/8"-8 x 12"                |       ~$18 | [McMaster.com](http://www.mcmaster.com/#98935a706/)
-    1 | Extruder Drive Gear                            |       ~$ 4 | [Amazon.com](http://amzn.com/B00T3XLFXG)
-    1 | 686 bearing.                                   |       ~$ 1 | [Amazon.com](http://amzn.com/B002BBGWNA)
-    1 | Borosilicate glass build platform. (213x200mm) |       ~$22 | [Amazon.com](http://amzn.com/B00QQ5Q3BI)
-    4 | Mini binder clips.                             |       ~$ 3 | [Amazon.com](http://amzn.com/B00006IBK2)
+Qty  | Description                                    | Total Cost | Where Found
+---: | ---------------------------------------------- | ---------: | -----------
+2.4Kg| Plastic Filament.  (@ $30/Kg)                  |       ~$72 | [MatterHackers.com](http://www.matterhackers.com/store/3d-printer-filament/175mm-pla-filament-black-1-kg)
+   2 | ACME threaded rod, 3/8"-8 x 12"                |       ~$18 | [McMaster.com](http://www.mcmaster.com/#98935a706/)
+   1 | Extruder Drive Gear                            |       ~$ 4 | [Amazon.com](http://amzn.com/B00T3XLFXG)
+   1 | 686 bearing.                                   |       ~$ 1 | [Amazon.com](http://amzn.com/B002BBGWNA)
+   1 | Borosilicate glass build platform. (213x200mm) |       ~$22 | [Amazon.com](http://amzn.com/B00QQ5Q3BI)
+   4 | Mini binder clips.                             |       ~$ 3 | [Amazon.com](http://amzn.com/B00006IBK2)
 
 ## Total Cost
 Not counting shipping costs, time, and labor.
