@@ -22,7 +22,7 @@ Here's a sneak preview: ![New Z Axis Preview](https://pbs.twimg.com/media/C78Tco
 
 **2017-03-18**
 Just found out (by Google search) that the Snappy 3D printer made it into the 2017 Guiness Book of World Records as the "Most 3D-printed 3D Printer."
-[https://books.google.com/books?id=JCJoDQAAQBAJ&lpg=RA1-PA3&dq=%22garth%20minette%22&pg=RA1-PA3#v=onepage&q=%22garth%20minette%22&f=false](Google Books reference)
+[Google Books reference](https://books.google.com/books?id=JCJoDQAAQBAJ&lpg=RA1-PA3&dq=%22garth%20minette%22&pg=RA1-PA3#v=onepage&q=%22garth%20minette%22&f=false)
 
 --
 
