@@ -6,21 +6,25 @@ A cheap, snap-together, nearly screw-less 3D printer (reprap) design that minimi
 
 Project Status
 --------------
-It works!  Undergoing progressive minor improvements.
 
-
-Links of Interest
------------------
-
-|Link|Description
-|----|-----------------
-|[Make](Make)|If you need to make changes and regenerate the model files, here's how.
-|[BOM](BOM)|Bill of Materials. Those parts you need to print or obtain to make a Snappy.
-|[Assembly](Assembly)|Instructions on how to assemble the Snappy 3d printer.
+[Snappy v1.1](v1.1/Index) is live and in the wild!
+[Snappy v1.5](v1.5/Index) is under development.
 
 
 Updates
 -------
+
+**2017-03-29**
+I was inspired and figured out how to get rid of the two metal lifter rods on the Snappy.  Snappy v1.5 is now under development with a new Z-axis design.
+Here's a sneak preview: ![New Z Axis Preview](https://pbs.twimg.com/media/C78TcoDVwAIrutk.jpg)
+
+--
+
+**2017-03-18**
+Just found out (by Google search) that the Snappy 3D printer made it into the 2017 Guiness Book of World Records as the "Most 3D-printed 3D Printer."
+[https://books.google.com/books?id=JCJoDQAAQBAJ&lpg=RA1-PA3&dq=%22garth%20minette%22&pg=RA1-PA3#v=onepage&q=%22garth%20minette%22&f=false](Google Books reference)
+
+--
 
 **2015-09-30**
 
