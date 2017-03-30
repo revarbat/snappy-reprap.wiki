@@ -7,8 +7,8 @@ A cheap, snap-together, nearly screw-less 3D printer (reprap) design that minimi
 Project Status
 --------------
 
-- [Snappy v1.1](v1.1/Index) is live and in the wild!
-- [Snappy v1.5](v1.5/Index) is under development.
+- [Snappy v1.1](v1.1-Home) is live and in the wild!
+- [Snappy v1.5](v1.5-Home) is under development.
 
 
 Updates
