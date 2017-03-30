@@ -7,4 +7,4 @@ Quick Links:
 
 --
 
-[![Snappy Rendering](https://github.com/revarbat/snappy-reprap/wiki/snappy_small.png)](https://github.com/revarbat/snappy-reprap/wiki/Rendering)
+[![Snappy Rendering](https://github.com/revarbat/snappy-reprap/wiki/v1.1/snappy_small.png)](https://github.com/revarbat/snappy-reprap/wiki/v1.1/Rendering)
