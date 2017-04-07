@@ -14,6 +14,12 @@ Project Status
 Updates
 -------
 
+**2017-04-06**
+Successful first live test of the new Z axis work screw lifter system!
+[![Snappy-RepRap Printing Printer Parts](http://img.youtube.com/vi/5K_etNLlEcc/0.jpg)](http://youtu.be/5K_etNLlEcc)
+
+--
+
 **2017-03-29**
 I was inspired and figured out how to get rid of the two metal lifter rods on the Snappy.  Snappy v1.5 is now under development with a new Z-axis design.
 Here's a sneak preview: ![New Z Axis Preview](https://pbs.twimg.com/media/C78TcoDVwAIrutk.jpg)
