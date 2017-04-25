@@ -8,7 +8,7 @@ Project Status
 --------------
 
 - [Snappy v1.1](v1.1-Home) is live and in the wild!
-- [Snappy v1.5](v1.5-Home) is currently undergoing design testing.
+- [Snappy v1.5](v1.5-Home) is currently undergoing design testing and tweaking.  Alpha test state.
 
 
 Updates
