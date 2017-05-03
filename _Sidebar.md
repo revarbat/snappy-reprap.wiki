@@ -7,6 +7,7 @@
 * [Bill Of Materials](v1.5-BOM)
 * [Generating Model Files](v1.5-Make)
 * [Assembly Instructions](v1.5-Assembly)
+* [Wiring Diagram](v1.5-Wiring)
 
 Other Links:
 * [RepRap.org Wiki Page](http://reprap.org/wiki/Snappy)
