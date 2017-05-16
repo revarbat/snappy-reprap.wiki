@@ -8,11 +8,16 @@ Project Status
 --------------
 
 - [Snappy v1.1](v1.1-Home) is live and in the wild!
-- [Snappy v1.5](v1.5-Home) is currently undergoing design testing and tweaking.  Alpha test state.
+- [Snappy v2.0](v2.0-Home) is currently undergoing design testing and tweaking.  Beta test state.
 
 
 Updates
 -------
+
+**2017-05-16**
+Renamed v1.5 to v2.0 to reflect the major changes in the design.  This design is nearing finalization.
+
+--
 
 **2017-04-06**
 Successful first live test of the new Z axis work screw lifter system!
