@@ -9,6 +9,12 @@
 * [Assembly Instructions](v2.0-Assembly)
 * [Wiring Diagram](v2.0-Wiring)
 
+[Snappy v3.0](v3.0-Home):
+* [Bill Of Materials](v3.0-BOM)
+* [Generating Model Files](v3.0-Make)
+* [Assembly Instructions](v3.0-Assembly)
+* [Wiring Diagram](v3.0-Wiring)
+
 Other Links:
 * [RepRap.org Wiki Page](http://reprap.org/wiki/Snappy)
 
