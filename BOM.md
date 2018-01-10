@@ -1,4 +1,4 @@
-# Bill Of Materials
+# Bill Of Materials for Snappy v1.1
 ## Required Tools
 You will need the following tools to assemble this printer.
 

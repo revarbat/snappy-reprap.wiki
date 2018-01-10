@@ -1,4 +1,4 @@
-# Snappy RepRap Assembly Instructions
+# Snappy RepRap v1.1 Assembly Instructions
 
 ##XY Motor Assembly
 

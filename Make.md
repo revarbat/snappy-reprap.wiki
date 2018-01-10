@@ -1,5 +1,5 @@
-Generating STL Files
-====================
+Generating STL Files for Snappy v1.1
+====================================
 For all platforms, you will need to have OpenSCAD installed. You can download OpenSCAD from their website at [http://www.openscad.org](http://www.openscad.org)
 
 
