@@ -1,7 +1,7 @@
 Welcome to the Snappy-Reprap wiki!
 ==================================
 
-A cheap, snap-together, nearly screw-less 3D printer (reprap) design that minimizes use of non-printed parts.  Current parts cost: **under $250**! That's including the cost of plastic used to print the parts.
+A cheap, snap-together, nearly screw-less self-replicating 3D printer (reprap) design that minimizes use of non-printed parts.  Current parts cost: **under $275**! That's including the cost of plastic used to print the parts.
 
 
 Project Status
@@ -9,11 +9,16 @@ Project Status
 
 - [Snappy v1.1](v1.1-Home) is live and in the wild!
 - [Snappy v2.0](v2.0-Home) works, but the Z axis is wobbly.
-- [Snappy v3.0](v3.0-Home) is undergoing initial testing.
+- [Snappy v3.0](v3.0-Home) is verified good!
 
 
 Updates
 -------
+
+**2018-02-02**
+Snappy 3.0 is now a verified working design!  I'm currently printing parts on it to test self-replication now.
+
+--
 
 **2018-01-10**
 Checked in initial design for Snappy 3.0.  Changes to a lifter rod design with bottom mounted motors for less weight on the bridge, and less wobble in the Z axis.
