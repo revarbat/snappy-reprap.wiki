@@ -9,7 +9,7 @@ Project Status
 
 - [Snappy v1.1](v1.1-Home) is live and in the wild!
 - [Snappy v2.0](v2.0-Home) works, but the Z axis is wobbly.
-- [Snappy v3.0](v3.0-Home) is verified good!
+- [Snappy v3.0](v3.0-Home) is verified working, though the X axis vibrates over much.
 
 
 Updates
